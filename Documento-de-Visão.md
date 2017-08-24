@@ -8,19 +8,19 @@
 
 ## Sumário
 
-1. [Introdução]https://github.com/naiieandrade/2017.2-Desenho/wiki/Documento-de-Vis%C3%A3o#1introdu%C3%A7%C3%A3o)   
+1. [Introdução](https://github.com/naiieandrade/2017.2-Desenho/wiki/Documento-de-Vis%C3%A3o#1introdu%C3%A7%C3%A3o)   
   1.1. [Propósito](https://github.com/naiieandrade/2017.2-Desenho/wiki/Documento-de-Vis%C3%A3o#11-prop%C3%B3sito)     
   1.2. [Escopo](https://github.com/naiieandrade/2017.2-Desenho/wiki/Documento-de-Vis%C3%A3o#12-escopo)    
   1.3. [Definições, acrônimos e abreviações](https://github.com/naiieandrade/2017.2-Desenho/wiki/Documento-de-Vis%C3%A3o#13-defini%C3%A7%C3%B5es-acr%C3%B4nimos-e-abrevia%C3%A7%C3%B5es)     
   1.4. [Referências](https://github.com/naiieandrade/2017.2-Desenho/wiki/Documento-de-Vis%C3%A3o#14-refer%C3%AAncias)    
   1.5. [Visão geral](https://github.com/naiieandrade/2017.2-Desenho/wiki/Documento-de-Vis%C3%A3o#15-vis%C3%A3o-geral)       
 2. [Posição](https://github.com/naiieandrade/2017.2-Desenho/wiki/Documento-de-Vis%C3%A3o#2-posi%C3%A7%C3%A3o)    
-  2.1. [Oportunidade de Negócios]https://github.com/naiieandrade/2017.2-Desenho/wiki/Documento-de-Vis%C3%A3o#21-oportunidade-de-neg%C3%B3cios)   
+  2.1. [Oportunidade de Negócios](https://github.com/naiieandrade/2017.2-Desenho/wiki/Documento-de-Vis%C3%A3o#21-oportunidade-de-neg%C3%B3cios)   
   2.2. [Instrução do problema](https://github.com/naiieandrade/2017.2-Desenho/wiki/Documento-de-Vis%C3%A3o#22-instru%C3%A7%C3%A3o-do-problema)  
   2.3. [Instrução de posição do produto](https://github.com/naiieandrade/2017.2-Desenho/wiki/Documento-de-Vis%C3%A3o#23-instru%C3%A7%C3%A3o-de-posi%C3%A7%C3%A3o-do-produto)    
 3. [Descrições das Partes Interessadas e Usuários](https://github.com/naiieandrade/2017.2-Desenho/wiki/Documento-de-Vis%C3%A3o#3-descri%C3%A7%C3%B5es-da-parte-interessada-e-do-usu%C3%A1rio)    
   3.1. [Demográficos de mercado](https://github.com/naiieandrade/2017.2-Desenho/wiki/Documento-de-Vis%C3%A3o#31-demogr%C3%A1ficos-de-mercado)   
-  3.2. [Resumo da parte interessada]https://github.com/naiieandrade/2017.2-Desenho/wiki/Documento-de-Vis%C3%A3o#32-resumo-da-parte-interessada)    
+  3.2. [Resumo da parte interessada](https://github.com/naiieandrade/2017.2-Desenho/wiki/Documento-de-Vis%C3%A3o#32-resumo-da-parte-interessada)    
   3.3. [Resumo do usuário](https://github.com/naiieandrade/2017.2-Desenho/wiki/Documento-de-Vis%C3%A3o#33-resumo-do-usu%C3%A1rio)    
   3.4. [Ambiente de usuário](https://github.com/naiieandrade/2017.2-Desenho/wiki/Documento-de-Vis%C3%A3o#34-ambiente-de-usu%C3%A1rio)   
   3.5. [Perfis dos usuários](https://github.com/naiieandrade/2017.2-Desenho/wiki/Documento-de-Vis%C3%A3o#35-perfis-dos-usu%C3%A1rios)        
