@@ -2,9 +2,10 @@
 
 | Nome |  E-mail  |   Github  |  
 |:---:|:---:|--- |
-|Naiara Andrade|camelonaiara@gmail.com|[@naiieandrade](https://github.com/naiieandrade)|   
+|Gabriel Viana|gabrielv14@gmail.com|[@GabrielDViana](https://github.com/GabrielDViana)| 
+|Iolane Andrade|gabrielv14@gmail.com|[@IolaneAndrade](https://github.com/IolaneAndrade)| 
+|Matheus Costa|matheusbattista@hotmail.com|[@matheusherique](https://github.com/matheusherique)| 
 |Matheus Figueiredo|ultra10vascaino@gmail.com|[@Matheusss03](https://github.com/Matheusss03)|  
-|Victor Hugo|guin-hu@hotmail.com|[@MrVictor42](https://github.com/MrVictor42)|  
-|Gabriel Viana|gabrielv14@gmail.com|[@GabrielDViana](https://github.com/GabrielDViana)|  
-|Ramon|igotaraujo97@gmail.com|[@IgorAraujo10](https://github.com/zero101010)|
-|Matheus|matheusbattista@hotmail.com|[@matheusbsilva](https://github.com/matheusbsilva)| 
+|Naiara Andrade|camelonaiara@gmail.com|[@naiieandrade](https://github.com/naiieandrade)|   
+|Ramon Sales|igotaraujo97@gmail.com|[@ramonsales](https://github.com/ramonsales)|
+|Victor Hugo|guin-hu@hotmail.com|[@MrVictor42](https://github.com/MrVictor42)| 
