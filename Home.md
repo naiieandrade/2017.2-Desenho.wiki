@@ -1,7 +1,7 @@
 ## Equipe 
 
 | Nome |  E-mail  |   Github  |  
-|:---:|:---:|--- |
+|:---:|:---:|:---:|
 |Gabriel Viana|gabrielv14@gmail.com|[@GabrielDViana](https://github.com/GabrielDViana)| 
 |Iolane Andrade|andrade.icaa@gmail.com|[@IolaneAndrade](https://github.com/IolaneAndrade)| 
 |Matheus Costa|matheus.bionicle@gmail.com|[@matheusherique](https://github.com/matheusherique)| 
