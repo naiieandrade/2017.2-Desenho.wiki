@@ -50,17 +50,17 @@
 
 ## 2.1 O que a solução fará?
 
-<p align="justify">A maneira como se dá o registro dos agendamentos em estabelecimentos pequenos, muitas vezes são feitas de maneira manual como anotações em papéis, que além de ser facilmente perdido, gera demora em se encontrar a reserva desejada. Isso ocorre devido a falta de sistemas próprios para o gerenciamento de reservas em seus estabelecimentos, que além de ser possível fazer uma requisição de reserva, os clientes e os donos dos estabelecimentos recebam feedbacks sobre os serviços prestados.</p>
-<p align="justify">Nosso projeto visa solucionar este problema por meio da informatização do sistema de agendamento de reservas.</p>
+<p align="justify">Fornecerá uma plataforma web personalizável que permitirá registrar um estabelecimento, o tipo de serviço prestado e a agenda de disponibilidade dos funcionários.</p>
 
 ## 2.2 Que características e benefícios o sistema irá prever?
 
+<p align="justify">O sistema irá permitir uma melhor organização dos agendamentos e recurso alocados dentro do estabelecimento, e facilitará o agendamento dos serviços tornando-o mais interativo.</p>
+
 ## 2.3 Para quem a solução irá prever benefícios?
 
-## 2.4 Quais perfomances a solução vai realizar?
+<p align="justify">A solução irá prover benefícios tanto para os clientes quanto para os donos dos estabelecimentos que optarem em utilizar o software.</p>
 
-# 3. Visão do Ambiente de Implantação  
+## 2.4 Quais desempenhos (Requisitos não funcionais) a solução irá realizar?
 
-## 3.1 Explicar como a solução interage com o contexto do cliente
+<p align="justify">Usabilidade, confiabilidade e portabilidade. </p>
 
-<p align="justify"> </p>
