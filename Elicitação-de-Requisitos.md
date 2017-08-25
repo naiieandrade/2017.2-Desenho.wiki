@@ -41,3 +41,8 @@ Beauty Date
 
 ### Referências
 
+<a href="https://m.sebrae.com.br/Sebrae/Portal%20Sebrae/Estudos%20e%20Pesquisas/Participacao%20das%20micro%20e%20pequenas%20empresas.pdf">Sebrae</a>
+
+https://www.sebrae.com.br/sites/PortalSebrae/artigos/como-iniciar-uma-analise-de-mercado-para-tomar-decisoes,500d7e0805b1a410VgnVCM1000003b74010aRCRD
+
+https://beautydate.com.br/
