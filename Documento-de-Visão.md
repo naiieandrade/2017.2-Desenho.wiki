@@ -1,11 +1,3 @@
-
-### Histórico de Versão
-
-| **Data** | **Versão** | **Descrição** | **Autor(es)** |
-| --- | --- | --- | --- |
-| 21/08/2017 | 0.1 | Criação do documento. | Victor |
-| 22/08/2017 | 0.2 | Tópico 1 - Visão do Produto. | Victor |
-
 ## Sumário
 
 1. [Visão do Portfólio](https://github.com/naiieandrade/2017.2-Desenho/wiki/Documento-de-Vis%C3%A3o#1-vis%C3%A3o-do-portf%C3%B3lio)   
@@ -27,31 +19,34 @@
 
 ## 1.1 Qual é o problema?
 
-<p align="justify"> </b>.</p>
+<p align="justify">A maneira como se dá o registro dos agendamentos em estabelecimentos pequenos, muitas vezes, são feitas de maneira manual como anotações em papéis, que além de serem facilmente perdidos, gera demora em se encontrar a reserva desejada. Isso ocorre devido a falta de sistemas próprios para o gerenciamento de reservas em seus estabelecimentos, além disso é ser possível fazer uma requisição de reserva, que os clientes e os donos dos estabelecimentos recebam feedbacks sobre os serviços prestados. </p>
 
 ## 1.2 O que é planejado resolver?
 
-<p align="justify">Este projeto tem a finalidade de suprir a necessidade de agendamento de serviços entre clientes e donos/responsáveis por estabelecimentos que prestem algum tipo de serviço.</p>
-<p align="justify">As partes interessadas buscam uma solução em software que os ajude a agilizar o agendamento para a prestação de serviços nos estabelecimentos de forma que tanto o cliente quando os donos e sócios se sintam bem ao realizar o agendamento de um serviço.</p>
+<p align="justify">É planejado resolver o problema da não informatização sobretudo de estabelecimentos de pequenos portes e oferecer um serviço de agendamento em seus serviços de maneira que não sejam perdidos os registros das reservas. </p>
 
 ## 1.3 Que solução será dada ao problema?
 
-<p align="justify">Alguns dos acrônimos, definições e abreviações usados neste documento são:</p>
+<p align="justify">Elaborar um software que ajude os donos de estabelecimentos a agendar os seus serviços de maneira mais rápida e eficiente. Os clientes também serão beneficiados pois eles poderão marcar serviços no estabelecimento sem saírem de casa.
+</p>
 
 ## 1.4 Como a solução futura irá resolver os problemas do cliente?  
+<p align="justify">Espera-se que com este software que será produzido, os clientes e donos de estabelecimentos consigam realizar os serviços de maneira rápida e eficiente, evitando perdas de dados.</p>
 
 ## 1.5 Qual é o diferencial do sistema?
 
-<p align="justify">Este documento descreve os detalhes sobre as características do software <b>NOME DO APP</b> a ser desenvolvido, especificando os problemas que estimularam a criação dessa solução em software. O documento é dividido da seguinte maneira: inicialmente é especificado qual problema motivou o desenvolvimento da solução, em seguida as partes interessadas são descritas, e por fim todos os recursos, restrições e requisitos do produto são apresentados.</p>
+<p align="justify">O diferencial deste software para os demais concorrentes é a sua capacidade de poder atualizar a posição do cliente na fila sem que o usuário precise ir até o estabelecimento.</p>
 
 ## 1.6 Qual é o contexto corrente do negócio?
 
+<p align="justify">Pequenas empresas utilizam papéis como forma de agendar os serviços com os clientes e isso leva há um problema de caso o dono perder esses papéis, o cliente pode ficar sem ser atendido no horário marcado.</p>
+
 # 2. Visão da Solução
 
-| **Ao desenvolver o épico** |  |
+| **Ao desenvolver o software** | Agendamento de reservas |
 | :--- | :--- |
-| **Será resolvido o problema da** |  |
-| **Gerando como resultado:** |  |
+| **Será resolvido o problema da** | perda de dados e ampliação no serviço de reservas |
+| **Gerando como resultado:** | <ul><li>automatização do processo</li><li>controle de acesso ao estabelecimento</li>           <li>aumentar o conforto dos clientes</li><ul>|
 
 ## 2.1 O que a solução fará?
 
