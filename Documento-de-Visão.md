@@ -4,6 +4,7 @@
 | **Data** | **Versão** | **Descrição** | **Autor(es)** |
 | --- | --- | --- | --- |
 | 21/08/2017 | 0.1 | Criação do documento. | Victor |
+| 22/08/2017 | 0.2 | Tópico 1 - Visão do Produto. | Victor |
 
 ## Sumário
 
