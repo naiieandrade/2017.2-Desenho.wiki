@@ -3,8 +3,7 @@
 
 | **Data** | **Versão** | **Descrição** | **Autor(es)** |
 | --- | --- | --- | --- |
-| 24/08/2017 | 0.1 | Introdução,Escopo e Visão Geral. | Victor |
-| 24/08/2017 | 0.2 | Oportunidade do negócios,Instrução do problema,Instrução de Posição do Produto. | Victor|
+| 21/08/2017 | 0.1 | Criação do documento. | Victor |
 
 ## Sumário
 
@@ -20,27 +19,6 @@
   2.3. [Instrução de posição do produto](https://github.com/naiieandrade/2017.2-Desenho/wiki/Documento-de-Vis%C3%A3o#23-instru%C3%A7%C3%A3o-de-posi%C3%A7%C3%A3o-do-produto)    
 3. [Descrições das Partes Interessadas e Usuários](https://github.com/naiieandrade/2017.2-Desenho/wiki/Documento-de-Vis%C3%A3o#3-descri%C3%A7%C3%B5es-da-parte-interessada-e-do-usu%C3%A1rio)    
   3.1. [Demográficos de mercado](https://github.com/naiieandrade/2017.2-Desenho/wiki/Documento-de-Vis%C3%A3o#31-demogr%C3%A1ficos-de-mercado)   
-  3.2. [Resumo da parte interessada](https://github.com/naiieandrade/2017.2-Desenho/wiki/Documento-de-Vis%C3%A3o#32-resumo-da-parte-interessada)    
-  3.3. [Resumo do usuário](https://github.com/naiieandrade/2017.2-Desenho/wiki/Documento-de-Vis%C3%A3o#33-resumo-do-usu%C3%A1rio)    
-  3.4. [Ambiente de usuário](https://github.com/naiieandrade/2017.2-Desenho/wiki/Documento-de-Vis%C3%A3o#34-ambiente-de-usu%C3%A1rio)   
-  3.5. [Perfis dos usuários](https://github.com/naiieandrade/2017.2-Desenho/wiki/Documento-de-Vis%C3%A3o#35-perfis-dos-usu%C3%A1rios)        
-  3.6. [Principais necessidades da parte interessada ou do Usuário](https://github.com/naiieandrade/2017.2-Desenho/wiki/Documento-de-Vis%C3%A3o#36-principais-necessidades-da-parte-interessada-ou-do-usu%C3%A1rio)    
-  3.7. [Alternativas e Concorrência](https://github.com/naiieandrade/2017.2-Desenho/wiki/Documento-de-Vis%C3%A3o#37-alternativas-e-concorr%C3%AAncia)    
-4. [Visão Geral do Produto](https://github.com/naiieandrade/2017.2-Desenho/wiki/Documento-de-Vis%C3%A3o#4-vis%C3%A3o-geral-do-produto)     
-  4.1. [Perspectiva do Produto](https://github.com/naiieandrade/2017.2-Desenho/wiki/Documento-de-Vis%C3%A3o#41-perspectiva-do-produto)   
-  4.2. [Resumo das capacidades](https://github.com/naiieandrade/2017.2-Desenho/wiki/Documento-de-Vis%C3%A3o#42-resumo-das-capacidades)       
-5. [Recursos do Produto](https://github.com/naiieandrade/2017.2-Desenho/wiki/Documento-de-Vis%C3%A3o#5-recursos-do-produto)           
-6. [Restrições](https://github.com/naiieandrade/2017.2-Desenho/wiki/Documento-de-Vis%C3%A3o#6-restri%C3%A7%C3%B5es)     
-  6.1. [Restrição de escopo](https://github.com/naiieandrade/2017.2-Desenho/wiki/Documento-de-Vis%C3%A3o#61-restri%C3%A7%C3%A3o-de-escopo)    
-  6.2. [Restrição de recursos financeiros](https://github.com/naiieandrade/2017.2-Desenho/wiki/Documento-de-Vis%C3%A3o#62-restri%C3%A7%C3%A3o-de-recursos-financeiros)   
-  6.3. [Restrição de desenvolvimento e implantação](https://github.com/naiieandrade/2017.2-Desenho/wiki/Documento-de-Vis%C3%A3o#63-restri%C3%A7%C3%A3o-de-desenvolvimento-e-implanta%C3%A7%C3%A3o)      
-7. [Faixas de Qualidade](https://github.com/naiieandrade/2017.2-Desenho/wiki/Documento-de-Vis%C3%A3o#7-faixas-de-qualidade)
-8. [Outros Requisitos do Produto](https://github.com/naiieandrade/2017.2-Desenho/wiki/Documento-de-Vis%C3%A3o#8-outros-requisitos-do-produto)   
-  8.1. [Requisitos de usabilidade](https://github.com/naiieandrade/2017.2-Desenho/wiki/Documento-de-Vis%C3%A3o#81-requisitos-de-usabilidade)    
-  8.2. [Requisitos do sistema](https://github.com/naiieandrade/2017.2-Desenho/wiki/Documento-de-Vis%C3%A3o#82-requisitos-do-sistema)   
-  8.3. [Requisitos de desempenho](https://github.com/naiieandrade/2017.2-Desenho/wiki/Documento-de-Vis%C3%A3o#83-requisitos-de-desempenho)    
-  8.4. [Requisitos de confiabilidade](https://github.com/naiieandrade/2017.2-Desenho/wiki/Documento-de-Vis%C3%A3o#84-requisitos-de-confiabilidade)   
-
 
 # 1. Visão do Portfólio
 
