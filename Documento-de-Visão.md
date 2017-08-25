@@ -42,133 +42,49 @@
   8.4. [Requisitos de confiabilidade](https://github.com/naiieandrade/2017.2-Desenho/wiki/Documento-de-Vis%C3%A3o#84-requisitos-de-confiabilidade)   
 
 
-# 1.Introdução
+# 1. Visão do Portfólio
 
-## 1.1 Propósito
+## 1.1 Qual é o problema?
 
-<p align="justify">Este propósito tem como objetivo definir e organizar as características sobre o desenvolvimento da solução <b>NOME DO APP</b>.</p>
+<p align="justify"> </b>.</p>
 
-## 1.2 Escopo
+## 1.2 O que é planejado resolver?
 
 <p align="justify">Este projeto tem a finalidade de suprir a necessidade de agendamento de serviços entre clientes e donos/responsáveis por estabelecimentos que prestem algum tipo de serviço.</p>
 <p align="justify">As partes interessadas buscam uma solução em software que os ajude a agilizar o agendamento para a prestação de serviços nos estabelecimentos de forma que tanto o cliente quando os donos e sócios se sintam bem ao realizar o agendamento de um serviço.</p>
 
-## 1.3 Definições, acrônimos e abreviações
+## 1.3 Que solução será dada ao problema?
 
 <p align="justify">Alguns dos acrônimos, definições e abreviações usados neste documento são:</p>
 
-## 1.4 Referências  
+## 1.4 Como a solução futura irá resolver os problemas do cliente?  
 
-## 1.5 Visão geral
+## 1.5 Qual é o diferencial do sistema?
 
 <p align="justify">Este documento descreve os detalhes sobre as características do software <b>NOME DO APP</b> a ser desenvolvido, especificando os problemas que estimularam a criação dessa solução em software. O documento é dividido da seguinte maneira: inicialmente é especificado qual problema motivou o desenvolvimento da solução, em seguida as partes interessadas são descritas, e por fim todos os recursos, restrições e requisitos do produto são apresentados.</p>
 
-# 2. Posição
-## 2.1 Oportunidade de Negócios
+## 1.6 Qual é o contexto corrente do negócio?
+
+# 2. Visão da Solução
+
+| **Ao desenvolver o épico** |  |
+| :--- | :--- |
+| **Será resolvido o problema da** |  |
+| **Gerando como resultado: ** |  |
+
+## 2.1 O que a solução fará?
 
 <p align="justify">A maneira como se dá o registro dos agendamentos em estabelecimentos pequenos, muitas vezes são feitas de maneira manual como anotações em papéis, que além de ser facilmente perdido, gera demora em se encontrar a reserva desejada. Isso ocorre devido a falta de sistemas próprios para o gerenciamento de reservas em seus estabelecimentos, que além de ser possível fazer uma requisição de reserva, os clientes e os donos dos estabelecimentos recebam feedbacks sobre os serviços prestados.</p>
 <p align="justify">Nosso projeto visa solucionar este problema por meio da informatização do sistema de agendamento de reservas.</p>
 
-## 2.2 Instrução do problema
+## 2.2 Que características e benefícios o sistema irá prever?
 
-| **O problema seria** |  |
-| :--- | :--- |
-| **que afeta** |  |
-| **cujo impacto é** |  |
-| **e uma boa solução seria** |  |
+## 2.3 Para quem a solução irá prever benefícios?
 
-## 2.3 Instrução de posição do produto
+## 2.4 Quais perfomances a solução vai realizar?
 
-| **Para** |  |
-| :--- | :--- |
-| **que** |  |
-| **o** |  |
-| **que** |  |
-| **diferente do** |  |
-| **nosso produto** |  |
+# 3. Visão do Ambiente de Implantação  
 
-# 3. Descrições da parte interessada e do usuário  
-
-## 3.1 Demográficos de mercado
-
-<p align="justify"> </p>
-
-## 3.2 Resumo da parte interessada
-
-| **Nome** | **Descrição** | **Responsabilidade** |
-| :--- | :--- | :--- |
-|      |      |      |
-|      |      |      |
-
-## 3.3 Resumo do usuário
-
-| **Nome** | **Descrição** |
-| :--- | :--- |
-|      |      |
-|      |      | 
-
-## 3.4 Ambiente de usuário
-
-<p align="justify"> </p>
-
-## 3.5 Perfis dos usuários
-
-## 3.6 Principais necessidades da parte interessada ou do Usuário
-
-| **Necessidade** | **Prioridade** | **Interesses** | **Solução atual** | **Solução proposta** |
-| --- | --- | --- | --- | --- |
-|     |     |     |     |     |
-|     |     |     |     |     |
-
-## 3.7 Alternativas e Concorrência
-
-# 4. Visão geral do produto
-
-## 4.1 Perspectiva do Produto
-
-<p align="justify"> </p>
-
-## 4.2 Resumo das capacidades
-
-| **Benefício para o Cliente** | **Recursos de suporte** |
-| --- | --- |
-|     |     |
-|     |     |
-
-# 5. Recursos do produto
-
-# 6. Restrições
-
-## 6.1 Restrição de escopo
-
-<p align="justify"> </p>
-
-## 6.2 Restrição de recursos financeiros
-
-<p align="justify"> </p>
-
-## 6.3 Restrição de desenvolvimento e implantação
-
-<p align="justify"> </p>
-
-# 7. Faixas de qualidade
-
-<p align="justify"> </p>
-
-# 8. Outros requisitos do produto
-
-## 8.1 Requisitos de usabilidade
-
-<p align="justify"> </p>
-
-## 8.2 Requisitos do sistema
-
-<p align="justify"> </p>
-
-## 8.3 Requisitos de desempenho
-
-<p align="justify"> </p>
-
-## 8.4 Requisitos de confiabilidade
+## 3.1 Explicar como a solução interage com o contexto do cliente
 
 <p align="justify"> </p>
