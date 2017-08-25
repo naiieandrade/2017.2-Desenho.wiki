@@ -8,7 +8,7 @@
   - [*What?*]()
   - [*Why?*](https://github.com/naiieandrade/2017.2-Desenho/wiki/Documento-de-Vis%C3%A3o)
   - [*Who?*]()
-  - [*Where?*]()
+  - [*Where?*](https://github.com/naiieandrade/2017.2-Desenho/wiki/Where)
   - [*When?*]()
   - [*How?*]()
   - [*How Much?*](https://github.com/naiieandrade/2017.2-Desenho/wiki/Plano-de-Custos)
