@@ -6,11 +6,8 @@
 
 # Planejamento da Release
 
-**Data de início:** 22 Abril    
-**Data de término:** 24 Junho
-
-**Quantidade de Sprints:** 9 sprints     
-**Duração da Sprint:** 1 semana  
+**Data de início:** 07 Agosto    
+**Data de término:** 08 Dezembro
 
 ### Temas de Investimento
 
