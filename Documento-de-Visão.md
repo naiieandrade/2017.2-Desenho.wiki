@@ -7,18 +7,20 @@
 
 ## Sumário
 
-1. [Introdução](https://github.com/naiieandrade/2017.2-Desenho/wiki/Documento-de-Vis%C3%A3o#1introdu%C3%A7%C3%A3o)   
-  1.1. [Propósito](https://github.com/naiieandrade/2017.2-Desenho/wiki/Documento-de-Vis%C3%A3o#11-prop%C3%B3sito)     
-  1.2. [Escopo](https://github.com/naiieandrade/2017.2-Desenho/wiki/Documento-de-Vis%C3%A3o#12-escopo)    
-  1.3. [Definições, acrônimos e abreviações](https://github.com/naiieandrade/2017.2-Desenho/wiki/Documento-de-Vis%C3%A3o#13-defini%C3%A7%C3%B5es-acr%C3%B4nimos-e-abrevia%C3%A7%C3%B5es)     
-  1.4. [Referências](https://github.com/naiieandrade/2017.2-Desenho/wiki/Documento-de-Vis%C3%A3o#14-refer%C3%AAncias)    
-  1.5. [Visão geral](https://github.com/naiieandrade/2017.2-Desenho/wiki/Documento-de-Vis%C3%A3o#15-vis%C3%A3o-geral)       
-2. [Posição](https://github.com/naiieandrade/2017.2-Desenho/wiki/Documento-de-Vis%C3%A3o#2-posi%C3%A7%C3%A3o)    
-  2.1. [Oportunidade de Negócios](https://github.com/naiieandrade/2017.2-Desenho/wiki/Documento-de-Vis%C3%A3o#21-oportunidade-de-neg%C3%B3cios)   
-  2.2. [Instrução do problema](https://github.com/naiieandrade/2017.2-Desenho/wiki/Documento-de-Vis%C3%A3o#22-instru%C3%A7%C3%A3o-do-problema)  
-  2.3. [Instrução de posição do produto](https://github.com/naiieandrade/2017.2-Desenho/wiki/Documento-de-Vis%C3%A3o#23-instru%C3%A7%C3%A3o-de-posi%C3%A7%C3%A3o-do-produto)    
-3. [Descrições das Partes Interessadas e Usuários](https://github.com/naiieandrade/2017.2-Desenho/wiki/Documento-de-Vis%C3%A3o#3-descri%C3%A7%C3%B5es-da-parte-interessada-e-do-usu%C3%A1rio)    
-  3.1. [Demográficos de mercado](https://github.com/naiieandrade/2017.2-Desenho/wiki/Documento-de-Vis%C3%A3o#31-demogr%C3%A1ficos-de-mercado)   
+1. [Visão do Portfólio](https://github.com/naiieandrade/2017.2-Desenho/wiki/Documento-de-Vis%C3%A3o#1-vis%C3%A3o-do-portf%C3%B3lio)   
+  1.1. [Qual é o problema?](https://github.com/naiieandrade/2017.2-Desenho/wiki/Documento-de-Vis%C3%A3o#11-qual-%C3%A9-o-problema)     
+  1.2. [O que é planejado resolver?](https://github.com/naiieandrade/2017.2-Desenho/wiki/Documento-de-Vis%C3%A3o#12-o-que-%C3%A9-planejado-resolver)    
+  1.3. [Que solução será dada ao problema?](https://github.com/naiieandrade/2017.2-Desenho/wiki/Documento-de-Vis%C3%A3o#13-que-solu%C3%A7%C3%A3o-ser%C3%A1-dada-ao-problema)     
+  1.4. [Como a solução futura irá resolver os problemas do cliente?](https://github.com/naiieandrade/2017.2-Desenho/wiki/Documento-de-Vis%C3%A3o#14-como-a-solu%C3%A7%C3%A3o-futura-ir%C3%A1-resolver-os-problemas-do-cliente)    
+  1.5. [Qual é o diferencial do sistema?](https://github.com/naiieandrade/2017.2-Desenho/wiki/Documento-de-Vis%C3%A3o#15-qual-%C3%A9-o-diferencial-do-sistema)
+  1.6. [Qual é o contexto corrente do negócio?](https://github.com/naiieandrade/2017.2-Desenho/wiki/Documento-de-Vis%C3%A3o#16-qual-%C3%A9-o-contexto-corrente-do-neg%C3%B3cio)       
+2. [Visão da Solução](https://github.com/naiieandrade/2017.2-Desenho/wiki/Documento-de-Vis%C3%A3o#2-vis%C3%A3o-da-solu%C3%A7%C3%A3o)    
+  2.1. [O que a solução fará?](https://github.com/naiieandrade/2017.2-Desenho/wiki/Documento-de-Vis%C3%A3o#21-o-que-a-solu%C3%A7%C3%A3o-far%C3%A1)   
+  2.2. [Que características e benefícios o sistema irá prever?](https://github.com/naiieandrade/2017.2-Desenho/wiki/Documento-de-Vis%C3%A3o#22-que-caracter%C3%ADsticas-e-benef%C3%ADcios-o-sistema-ir%C3%A1-prever)  
+  2.3. [Para quem a solução irá prever benefícios?](https://github.com/naiieandrade/2017.2-Desenho/wiki/Documento-de-Vis%C3%A3o#23-para-quem-a-solu%C3%A7%C3%A3o-ir%C3%A1-prever-benef%C3%ADcios)
+  2.4. [Quais performances a solução vai realizar?](https://github.com/naiieandrade/2017.2-Desenho/wiki/Documento-de-Vis%C3%A3o#24-quais-perfomances-a-solu%C3%A7%C3%A3o-vai-realizar)    
+3. [Visão do Ambiente de Implantação](https://github.com/naiieandrade/2017.2-Desenho/wiki/Documento-de-Vis%C3%A3o#3-vis%C3%A3o-do-ambiente-de-implanta%C3%A7%C3%A3o)    
+  3.1. [Explicar como a solução interage com o contexto do cliente](https://github.com/naiieandrade/2017.2-Desenho/wiki/Documento-de-Vis%C3%A3o#31-explicar-como-a-solu%C3%A7%C3%A3o-interage-com-o-contexto-do-cliente)   
 
 # 1. Visão do Portfólio
 
@@ -48,7 +50,7 @@
 | **Ao desenvolver o épico** |  |
 | :--- | :--- |
 | **Será resolvido o problema da** |  |
-| **Gerando como resultado: ** |  |
+| **Gerando como resultado:** |  |
 
 ## 2.1 O que a solução fará?
 
