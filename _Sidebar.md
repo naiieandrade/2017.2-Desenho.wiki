@@ -10,7 +10,7 @@
   - [*Who?*](https://github.com/naiieandrade/2017.2-Desenho/wiki/Who%3F)
   - [*Where?*](https://github.com/naiieandrade/2017.2-Desenho/wiki/Where)
   - [*When?*]()
-  - [*How?*]()
+  - [*How?*](https://github.com/naiieandrade/2017.2-Desenho/wiki/How)
   - [*How Much?*](https://github.com/naiieandrade/2017.2-Desenho/wiki/Plano-de-Custos)
 
 * [Documento de Visão](https://github.com/naiieandrade/2017.2-Desenho/wiki/Documento-de-Vis%C3%A3o)
