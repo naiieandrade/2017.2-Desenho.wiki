@@ -1,7 +1,8 @@
 # Gerenciamento de Riscos
-O processo de gerenciamento de riscos é uma das atividades mais significativas dentro da gerência de projetos, já que esta envolve antecipar riscos que possam afetar o cronograma ou a qualidade do software que está sendo desenvolvido, assim como agir e tomar medidas que possam evitar ou diminuir esses riscos.
 
-É possível visualizar os principais riscos identificados pela equipe dentro do projeto desenvolvido na disciplina ao se observar a tabela abaixo.
+<p align = "justify">O processo de gerenciamento de riscos é uma das atividades mais significativas dentro da gerência de projetos, já que esta envolve antecipar riscos que possam afetar o cronograma ou a qualidade do software que está sendo desenvolvido, assim como agir e tomar medidas que possam evitar ou diminuir esses riscos.</p>
+
+<p align = "justify">É possível visualizar os principais riscos identificados pela equipe dentro do projeto desenvolvido na disciplina ao se observar a tabela abaixo.</p>
 
 Risco|Afeta|Descrição
 -----|-----|---------
@@ -12,16 +13,18 @@ Espaço de tempo curto para desenvolvimento|Projeto e produto|O tempo disponíve
 |Tamanho de software subestimado|Produto|O tempo de desenvolvimento da solução proposta pode estar sendo subestimado pelos integrantes.|
 |Complexidade de implementação difícil de ser estimada|Produto|Devido a ausência de domínio da tecnologia por parte de toda a equipe, a noção da complexidade do software a ser desenvolvido é vaga.|
 
-O processo de gerenciamento de riscos é iterativo e percorre todo o projeto, possuindo quatro estágios bem definidos, são eles:
+<p align = "justify">O processo de gerenciamento de riscos é iterativo e percorre todo o projeto, possuindo quatro estágios bem definidos, são eles:
+
 1. Identificação de Riscos
 2. Análise de Riscos
 3. Planejamento de Riscos
 4. Monitoramento de Riscos
 
 ## Identificação de Riscos
-É o primeiro estágio do processo de gerenciamento de riscos, onde são identificados os principais riscos que podem representar grandes ameaças, sejam elas para o processo e/ou para o produto final.
 
-A seguir são relatados os principais riscos identificados separados por alguns dos tipos de riscos existentes.
+<p align = "justify">É o primeiro estágio do processo de gerenciamento de riscos, onde são identificados os principais riscos que podem representar grandes ameaças, sejam elas para o processo e/ou para o produto final.</p>
+
+<p align = "justify">A seguir são relatados os principais riscos identificados separados por alguns dos tipos de riscos existentes.</p>
 
 Tipo de risco|Possíveis riscos
 ------------|----------------
@@ -31,9 +34,10 @@ Organizacional|(3)Dificuldade em gerenciar o grande número de integrantes da eq
 Estimativa|(5)O tempo de desenvolvimento do software pode estar sendo subestimado pelos integrantes./ (6)Devido a ausência de domínio da tecnologia por parte da equipe, a noção da complexidade do software a ser desenvolvido é vaga.|
 
 ## Análise de Riscos
-Durante o processo de análise de riscos é realizada a avaliação da probabilidade de ocorrência dos riscos identificados e da gravidade que estes podem ter sobre o projeto e o produto final caso cheguem a ocorrer.
 
-Na tabela abaixo são encontrados os riscos identificados para o projeto junto de suas respectivas probabilidades e efeitos.
+<p align = "justify">Durante o processo de análise de riscos é realizada a avaliação da probabilidade de ocorrência dos riscos identificados e da gravidade que estes podem ter sobre o projeto e o produto final caso cheguem a ocorrer.</p>
+
+<p align = "justify">Na tabela abaixo são encontrados os riscos identificados para o projeto junto de suas respectivas probabilidades e efeitos.</p>
 
 Risco|Probabilidade|Efeito|
 -----|-------------|------
@@ -45,9 +49,10 @@ Risco|Probabilidade|Efeito|
 (5)O tempo de desenvolvimento do software pode estar sendo subestimado pelos integrantes.|Moderada|Tolerável|
 
 ## Planejamento de Riscos
-O processo de planejamento de riscos busca desenvolver estratégias para minimizar ou evitar os riscos que foram identificados. 
 
-Logo abaixo podem ser encontrados os riscos seguidos de respectivas medidas tomadas pela equipe com o intuito de amenizar as chances destes ocorrerem.
+<p align = "justify">O processo de planejamento de riscos busca desenvolver estratégias para minimizar ou evitar os riscos que foram identificados. </p>
+
+<p align = "justify">Logo abaixo podem ser encontrados os riscos seguidos de respectivas medidas tomadas pela equipe com o intuito de amenizar as chances destes ocorrerem.</p>
 
 Risco|Estratégia|
 -----|----------
@@ -59,6 +64,7 @@ Tamanho de software subestimado|A partir do aprendizado da tecnologia obtido pel
 Complexidade de implementação difícil de ser estimada|Pesquisas acerca das funcionalidades que se deseja implementar com o intuito de estimar a complexidade de desenvolvimento e por consequência de alternativas para implementação.|
 
 ## Monitoramento de Riscos
-O monitoramento de riscos consiste no acompanhamento dos riscos identificados inicialmente, ao longo de todo o processo, buscando verificar se a probabilidade dos riscos aumentou ou não e se os efeitos destes riscos mudou ou não.
 
-Ao decorrer do desenvolvimento do projeto, os riscos presentes neste documento serão reavaliados e a partir de mudanças encontradas nas probabilidades e nos efeitos dos riscos identificados, serão tomadas novas medidas com a finalidade de evitar ou diminuir ao máximo as ameaças ao projeto e ao produto final.
+<p align = "justify">O monitoramento de riscos consiste no acompanhamento dos riscos identificados inicialmente, ao longo de todo o processo, buscando verificar se a probabilidade dos riscos aumentou ou não e se os efeitos destes riscos mudou ou não.</p>
+
+<p align = "justify">Ao decorrer do desenvolvimento do projeto, os riscos presentes neste documento serão reavaliados e a partir de mudanças encontradas nas probabilidades e nos efeitos dos riscos identificados, serão tomadas novas medidas com a finalidade de evitar ou diminuir ao máximo as ameaças ao projeto e ao produto final.</p>
