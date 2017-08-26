@@ -28,10 +28,10 @@ Espaço de tempo curto para desenvolvimento|Projeto e produto|O tempo disponíve
 
 Tipo de risco|Possíveis riscos
 ------------|----------------
-Tecnologia|(1)Falta de domínio de parte dos membros com a tecnologia escolhida (Python Django).|
-Pessoas|(2)Integrantes também tem que dedicar parte do seu tempo a realizar atividades de outras disciplinas.|
-Organizacional|(3)Dificuldade em gerenciar o grande número de integrantes da equipe./ (4)O tempo disponível até a entrega do produto é bastante limitado.|
-Estimativa|(5)O tempo de desenvolvimento do software pode estar sendo subestimado pelos integrantes./ (6)Devido a ausência de domínio da tecnologia por parte da equipe, a noção da complexidade do software a ser desenvolvido é vaga.|
+Tecnologia|(1) Falta de domínio de parte dos membros com a tecnologia escolhida (Python Django).|
+Pessoas|(2) Integrantes também tem que dedicar parte do seu tempo a realizar atividades de outras disciplinas.|
+Organizacional|(3) Dificuldade em gerenciar o grande número de integrantes da equipe. <br/>(4) O tempo disponível até a entrega do produto é bastante limitado.|
+Estimativa|(5) O tempo de desenvolvimento do software pode estar sendo subestimado pelos integrantes.<br/> (6) Devido a ausência de domínio da tecnologia por parte da equipe, a noção da complexidade do software a ser desenvolvido é vaga.|
 
 ## Análise de Riscos
 
