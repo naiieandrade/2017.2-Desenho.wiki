@@ -7,7 +7,7 @@
 * [5W2H](https://github.com/naiieandrade/2017.2-Desenho/wiki/5W2H)
   - [*What?*](https://github.com/naiieandrade/2017.2-Desenho/wiki/What%3F)
   - [*Why?*](https://github.com/naiieandrade/2017.2-Desenho/wiki/Documento-de-Vis%C3%A3o)
-  - [*Who?*]()
+  - [*Who?*](https://github.com/naiieandrade/2017.2-Desenho/wiki/Who%3F)
   - [*Where?*](https://github.com/naiieandrade/2017.2-Desenho/wiki/Where)
   - [*When?*]()
   - [*How?*]()
