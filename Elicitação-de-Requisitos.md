@@ -28,11 +28,11 @@ Beauty Date
 
 ## Necessidade
 
-<p align = "justify">O projeto tem o foco em atender a dois públicos e tem o objetivo de ser o intermédio entre o prestador de serviços e o cliente final. E para a elicitação de requisitos do sistema foi primeiro aplicado um questionário geral com uma amostra total de 212 respostas, aplicada entre os dias 24 e 25 de agosto. Também foi utilizado a técnica de entrevista informal com Microempreendedores Individuais (MEIs) e Empresa de Pequeno Porte (EPPs). 
+<p align = "justify">O projeto tem o foco em atender a dois públicos e tem o objetivo de ser o intermédio entre o prestador de serviços e o cliente final. E para a elicitação de requisitos do sistema foi primeiro aplicado um questionário geral com uma amostra total de 336 respostas, aplicada entre os dias 24 e 25 de agosto. Também foi utilizado a técnica de entrevista informal com Microempreendedores Individuais (MEIs) e Empresa de Pequeno Porte (EPPs). 
 
 <p align = "justify">A faixa etária da maioria das pessoas que responderam o questionário estão entre 19 e 29 anos de idade com a maioria sendo mulher.
 
-<p align = "justify">É possível identificar que cerca de 12% das pessoas são prestadoras de serviços e que quando se procura um serviço mais de 66% das pessoas pesquisam primeiro na internet.
+<p align = "justify">É possível identificar que cerca de 10% das pessoas são prestadoras de serviços e que quando se procura um serviço mais de 66% das pessoas pesquisam primeiro na internet.
 
 <p align = "justify">Quanto aos serviços mais utilizados estão cabeleireiro, barbearia, manicure, petshop, massagem e depilação.
 
