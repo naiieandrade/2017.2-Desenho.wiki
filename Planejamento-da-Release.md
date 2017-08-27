@@ -1,9 +1,3 @@
-### Histórico de Versão
-
-| **Data** | **Versão** | **Descrição** | **Autor(es)** |
-| --- | --- | --- | --- |
-| 25/08/2017 | 0.1 | Elaboração inicial do documento e criação do sumário.| Naiara Andrade |  
-
 # Planejamento da Release
 
 **Data de início:** 07 Agosto    

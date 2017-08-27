@@ -1,11 +1,3 @@
-### Histórico de Versão
-
-| **Data** | **Versão** | **Descrição** | **Autor(es)** |
-| --- | :---: | --- | --- |
-| 24/08/2017 | 0.1 | Elaboração inicial do documento.| Matheus Figueiredo |  
-|25/08/2017 |1.0|Finalização do documento e atualização de valores. |Matheus Figueiredo|
-
-
 ## Sumário
 
 ## Custos Relativos ao Projeto

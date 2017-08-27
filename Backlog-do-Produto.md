@@ -1,9 +1,3 @@
-### Histórico de Versão
-
-| **Data** | **Versão** | **Descrição** | **Autor(es)** |
-| --- | --- | --- | --- |
-| 26/08/2017 | 0.1 | Criação do documento e começando a escrever as histórias.| Victor Mota |  
-
 | Identificador | Estória | Pontuação |
 | :---: | --- |  :---: | 
 | <b><i>US01</i></b> | Eu, como dono, desejo manter o estabelecimento para melhor administrar o estabelecimento na qual sou responsável. | 8 | 
