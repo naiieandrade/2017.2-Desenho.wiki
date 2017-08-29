@@ -15,7 +15,6 @@
    * **FT03** - Manter profissional     
 * **EP02** - Gerenciamento de serviços desejados    
    * **FT04** - Manter cliente    
-   * **FT05** - Manter serviços    
-   * **FT06** - Manter estabelecimentos favoritos    
+   * **FT05** - Manter serviços     
 
 
