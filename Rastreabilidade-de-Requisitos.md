@@ -12,8 +12,8 @@ UC - Casos de Uso
 
 |ID|O Problema|Afeta|Cujo Impacto|Uma boa Solução seria|
 |-------------|----------|-----|------------|---------------------|
-|PR01|O problema de encontrar serviços que atendam as suas necessidades|As pessoas que precisam de tais serviços|Cujo impacto é ... |Uma boa solução seria o desenvolvimento de um software que auxilie as pessoas interessadas em encontrar e agendar determinados serviços|
-|PR02|O problema de divulgar e organizar o atendimento dos serviços prestados|As pessoas que prestram tais serviços|Cujo impacto é ... |Uma boa solução seria o desenvolvimento de um software que auxilie o estabelecimento e profissionais a organizar e gerenciar serviços agendados online|
+|PR01| O problema de encontrar serviços que atendam as suas necessidades | As pessoas que precisam de tais serviços |  |Uma boa solução seria o desenvolvimento de um software que auxilie as pessoas interessadas em encontrar e agendar determinados serviços |
+|PR02| O problema de divulgar e organizar o atendimento dos serviços prestados|As pessoas que prestam tais serviços ||Uma boa solução seria o desenvolvimento de um software que auxilie o estabelecimento e profissionais a organizar e gerenciar serviços agendados online|
 
 ## 4. Identificar Necessidades
 
