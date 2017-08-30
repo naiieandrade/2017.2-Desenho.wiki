@@ -28,9 +28,21 @@ UC - Casos de Uso
 
 ## 5. Requisitos Funcionais
 
-|ID| Requisitos | 
-|--|-------------|
-|RF01| O sistema deve permitir com que o Diretor possa efetuar cadastro dos alunos |
+|PR|NE|ID| Requisitos | 
+|--|--|--|-------------|
+|PR|NE|RF01| O sistema deve permitir com que o Cliente possa procurar por serviços |
+|PR|NE|RF01| O sistema deve permitir o Cliente manter cadastro no sistema |
+|PR|NE|RF01| O sistema deve permitir o Cliente agendar tal serviço em horário disponível |
+|PR|NE|RF01| O sistema deve permitir o Cliente escolher o profissional para o serviço desejado |
+|PR|NE|RF01| O sistema deve permitir o Cliente classificar o estabelecimento que realizou serviço |
+|PR|NE|RF01|--|
+|PR|NE|RF01| O sistema deve permitir o Proprietário manter o cadastro do estabelecimento |
+|PR|NE|RF01| O sistema deve permitir o Proprietário manter o cadastro dos profissionais do estabelecimento |
+|PR|NE|RF01| O sistema deve permitir o Proprietário gerenciar a disponibilidade de horários do estabelecimento |
+|PR|NE|RF01| O sistema deve permitir o Proprietário gerenciar informações sobre o estabelecimento |
+|PR|NE|RF01| O sistema deve permitir o Proprietário visualizar dados dos clientes marcados |
+
+
 
 ## 7. Necessidades X Requisitos do Sistema
 
