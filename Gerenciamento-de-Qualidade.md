@@ -20,7 +20,7 @@ O ciclo PDCA é assim chamado devido ao nome em inglês de cada uma das etapas q
 
 ![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/processoartefato.PNG)
 
-<p align = "justify"> <b>Confeccionar artefatos</b>: Essa atividade engloba o planejamento e a elaboração dos artefatos (Planejar e Fazer). Os planos da gerência (GPP) para condução do projeto e os artefatos do time de desenvolvimento (MDS).
+<p align = "justify"> <b>Confeccionar artefatos</b>: Essa atividade engloba o planejamento e a elaboração dos artefatos (Planejar e Fazer). 
 <p align = "justify"> <b>Revisar artefatos</b>: Essa atividade consiste em Checar se os artefatos estão em conformidade. Caso estejam, como é mostrado na imagem o fluxo principal, o artefato é concluído. Caso contrário, é apontado os erros ou pontos de melhoria.
 <p align = "justify"> <b>Corrigir artefatos</b>: Essa atividade que pode acontecer simultaneamente com <i>propor melhorias</i> e consiste na correção dos artefatos, é a ação do PDCA. Seguindo, após a correção dos artefatos o processo retorna a <i>revisão dos artefatos</i> até que atingir a qualidade esperada.
 <p align = "justify"> <b>Propor melhorias</b>: Atividade que pode acontecer simultaneamente com <i>corrigir artefatos</i>, consiste em propor melhorias caso a qualidade ainda não tenha sido alcançada. Após a proposta, nesse fluxo alternativo, o processo retorna as atividades do início: confeccionar artefatos até que se tenha o artefato concluído.
