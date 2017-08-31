@@ -54,7 +54,8 @@ UC - Casos de Uso
 |PR|NE|RF01| Consultar histórico de serviços agendados |
 |PR|NE|RF01| Consultar serviço agendado por período de tempo |
 
-
+|PR|NE|ID| Requisitos | 
+|--|--|--|-------------|
 |PR|NE|RF01| Consultar avaliação média do estabelecimento |
 |PR|NE|RF01| ~~~~~~~~~~~~~~~~~~~~ |
 |PR|NE|RF01| F. Cadastro de cliente. Criar login de Cliente  |
