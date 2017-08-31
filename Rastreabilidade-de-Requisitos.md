@@ -30,6 +30,19 @@ UC - Casos de Uso
 
 |PR|NE|ID| Requisitos | 
 |--|--|--|-------------|
+|PR|NE|RF01| F. Cadastro de cliente. Incluir cadastro de Cliente  |
+|PR|NE|RF01| Alterar cadastro de Cliente  |
+|PR|NE|RF01| Excluir cadastro de Cliente  |
+|PR|NE|RF01| F. Agendamento de serviço. Incluir cadastro de serviço agendado  |
+|PR|NE|RF01| Consultar cadastro de serviço agendado  |
+|PR|NE|RF01| Alterar cadastro de serviço agendado  |
+|PR|NE|RF01| Excluir cadastro de serviço agendado  |
+|PR|NE|RF01| Consultar histórico de serviços do cliente (?)  |
+|PR|NE|RF01| Consultar serviço agendado por período de tempo (tipo, até o dia do agendamento?) |
+|PR|NE|RF01| F. Avaliação do estabelecimento. Incluir avaliação do estabelecimento do qual o serviço foi prestado |
+|PR|NE|RF01| Alterar avaliação do estabelecimento do qual o serviço foi prestado |
+|PR|NE|RF01| Consultar avaliação média do estabelecimento |
+|PR|NE|RF01| F. Cadastro de cliente. Criar login de Cliente  |
 |PR|NE|RF01| O sistema deve permitir com que o Cliente possa procurar por serviços |
 |PR|NE|RF01| O sistema deve permitir o Cliente manter cadastro no sistema |
 |PR|NE|RF01| O sistema deve permitir o Cliente agendar tal serviço em horário disponível |
