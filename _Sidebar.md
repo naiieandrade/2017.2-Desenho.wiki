@@ -6,24 +6,24 @@
 
 * [5W2H](https://github.com/naiieandrade/2017.2-Desenho/wiki/5W2H)
   - *What?*
-    - [Análise de Mercado]()
-    - [Planejamento da Release]()
-    - [Canvas]()
+    - [Análise de Mercado](https://github.com/naiieandrade/2017.2-Desenho/wiki/An%C3%A1lise-de-Mercado)
+    - [Planejamento da Release](https://github.com/naiieandrade/2017.2-Desenho/wiki/Planejamento-da-Release)
+    - [Canvas](https://github.com/naiieandrade/2017.2-Desenho/wiki/Canvas)
   - *Why?*
     - [Documento de Visão](https://github.com/naiieandrade/2017.2-Desenho/wiki/Documento-de-Vis%C3%A3o)
   - *Who?*
-    - [Descriçãp]()
+    - [Descriçãp](https://github.com/naiieandrade/2017.2-Desenho/wiki/Descri%C3%A7%C3%A3o)
   - *Where?*
     - [Cronograma]()
   - *When?*
-    - [Relatório de Qualidade]()
+    - [Relatório de Qualidade](https://github.com/naiieandrade/2017.2-Desenho/wiki/Gerenciamento-de-Qualidade)
   - *How?*
-    - [Modelagem da Metodologia]()
+    - [Modelagem da Metodologia](https://github.com/naiieandrade/2017.2-Desenho/wiki/Modelagem-da-Metodologia)
     - [Gerenciamento de Riscos](https://github.com/naiieandrade/2017.2-Desenho/wiki/Gerenciamento-de-Riscos)
   - *How Much?*
-    - [Relatório de Custos]()
+    - [Relatório de Custos](https://github.com/naiieandrade/2017.2-Desenho/wiki/Relat%C3%B3rio-de-Custos)
 
 * [Descrição Arquitetural]()
   - [Diagrama de Casos de Uso](https://github.com/naiieandrade/2017.2-Desenho/wiki/Diagrama-De-Classe)
-  - [Diagrama de Classes]()
+  - [Diagrama de Classes](https://github.com/naiieandrade/2017.2-Desenho/wiki/Diagrama-De-Classe)
   - [Modelagem de Banco de Banco de Dados 💩](https://github.com/naiieandrade/2017.2-Desenho/wiki/Banco-de-Dados)
