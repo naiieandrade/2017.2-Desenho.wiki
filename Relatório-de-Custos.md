@@ -1,5 +1,3 @@
-## Sumário
-
 ## Custos Relativos ao Projeto
 
 ### Recursos Humanos
