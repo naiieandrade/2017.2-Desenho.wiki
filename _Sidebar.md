@@ -12,7 +12,7 @@
   - *Why?*
     - [Documento de Visão](https://github.com/naiieandrade/2017.2-Desenho/wiki/Documento-de-Vis%C3%A3o)
   - *Who?*
-    - [Descriçãp](https://github.com/naiieandrade/2017.2-Desenho/wiki/Descri%C3%A7%C3%A3o)
+    - [Descrição](https://github.com/naiieandrade/2017.2-Desenho/wiki/Descri%C3%A7%C3%A3o)
   - *Where?*
     - [Cronograma]()
   - *When?*
