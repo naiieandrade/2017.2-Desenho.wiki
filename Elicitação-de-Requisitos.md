@@ -1,4 +1,8 @@
-# Análise de Mercado
+## Elicitação de Requisitos
+
+<p align = "justify">Para elicitação de requisitos foram utilizados de questionários e entrevistas informais.
+
+## Análise de Mercado
 
 <p align = "justify">As Micro e Pequenas Empresas (MPE) vêm progressivamente aumentando sua relevância na economia brasileira. Constatou-se que, em termos agregados, esta participação era de 21% em 1985, aumentou para 23% em 2001 e para 27% em 2011. Esta participação aumentou tanto em Serviços como no Comércio tendo se reduzido um pouco na atividade Industrial, onde predominam médias e grandes empresas que se beneficiam de economias de escala.
 
@@ -20,7 +24,7 @@
 
 ## Sistemas similares
 
-Beauty Date
+### Beauty Date
 
 <p align = "justify"> Beauty Date oferece a facilidade do cliente encontrar serviços de beleza próximos, assim como seu agendamento online. Além da plataforma web, aplicativo está disponível para celulares iOS e Android. (App Store e Google Play) Possui filtros de cidade, tipo de estabelecimento e preço e disponibiliza os preços de cada estabelecimento. Também possui uma página personalizável de cada estabelecimento com informações sobre o local, formas de pagamento e estacionamento. Tem a opção de escolher o profissional e o horário disponível.
 
