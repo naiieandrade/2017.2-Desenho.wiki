@@ -28,48 +28,76 @@ UC - Casos de Uso
 
 ## 5. Requisitos Funcionais
 
-|PR|NE|ID| Requisitos | 
-|--|--|--|-------------|
-|PR|NE|RF01| F. Cadastro de cliente. Incluir cadastro de Cliente  |
-|PR|NE|RF01| Alterar cadastro de Cliente  |
-|PR|NE|RF01| Excluir cadastro de Cliente  |
-|PR|NE|RF01| F. Agendamento de serviço. Incluir cadastro de serviço agendado  |
-|PR|NE|RF01| Consultar cadastro de serviço agendado  |
-|PR|NE|RF01| Alterar cadastro de serviço agendado  |
-|PR|NE|RF01| Excluir cadastro de serviço agendado  |
-|PR|NE|RF01| Consultar histórico de serviços do cliente (?)  |
-|PR|NE|RF01| Consultar serviço agendado por período de tempo (tipo, até o dia do agendamento?) |
-|PR|NE|RF01| F. Avaliação do estabelecimento. Incluir avaliação do estabelecimento do qual o serviço foi prestado |
-|PR|NE|RF01| Alterar avaliação do estabelecimento do qual o serviço foi prestado |
-|PR|NE|RF01| Consultar avaliação média do estabelecimento |
-|PR|NE|RF01| -- |
-|PR|NE|RF01| F. Cadastro de estabelecimento. Incluir cadastro de estabelecimento  |
-|PR|NE|RF01| Alterar cadastro de estabelecimento  |
-|PR|NE|RF01| Excluir cadastro de estabelecimento  |
-|PR|NE|RF01| F. Gerenciamento de agendamentos de serviço. Incluir cadastro de serviço  |
-|PR|NE|RF01| Consultar cadastro de serviço agendado |
-|PR|NE|RF01| Alterar cadastro de serviço agendado |
-|PR|NE|RF01| Excluir cadastro de serviço agendado |
-|PR|NE|RF01| Consultar dados de cliente com serviço agendado |
-|PR|NE|RF01| Consultar histórico de serviços agendados |
-|PR|NE|RF01| Consultar serviço agendado por período de tempo |
+|ID|Funcionalidades|
+|--|--|
+|F01| Cadastro de cliente |
+|F02| Agendamento de serviço  |
+|F03| Avaliação do estabelecimento |
+|F04| Cadastro de estabelecimento |
+|F05| Gerenciamento de agendamentos de serviço  |
+|F06| Notificação de agendamento |
 
-|PR|NE|ID| Requisitos | 
-|--|--|--|-------------|
-|PR|NE|RF01| Consultar avaliação média do estabelecimento |
-|PR|NE|RF01| ~~~~~~~~~~~~~~~~~~~~ |
-|PR|NE|RF01| F. Cadastro de cliente. Criar login de Cliente  |
-|PR|NE|RF01| O sistema deve permitir com que o Cliente possa procurar por serviços |
-|PR|NE|RF01| O sistema deve permitir o Cliente manter cadastro no sistema |
-|PR|NE|RF01| O sistema deve permitir o Cliente agendar tal serviço em horário disponível |
-|PR|NE|RF01| O sistema deve permitir o Cliente escolher o profissional para o serviço desejado |
-|PR|NE|RF01| O sistema deve permitir o Cliente classificar o estabelecimento que realizou serviço |
-|PR|NE|RF01|--|
-|PR|NE|RF01| O sistema deve permitir o Proprietário manter o cadastro do estabelecimento |
-|PR|NE|RF01| O sistema deve permitir o Proprietário manter o cadastro dos profissionais do estabelecimento |
-|PR|NE|RF01| O sistema deve permitir o Proprietário gerenciar a disponibilidade de horários do estabelecimento |
-|PR|NE|RF01| O sistema deve permitir o Proprietário gerenciar informações sobre o estabelecimento |
-|PR|NE|RF01| O sistema deve permitir o Proprietário visualizar dados dos clientes marcados |
+
+|FN|PR|NE|ID| Requisitos | 
+|--|--|--|--|-------------|
+|PR|NE|RF01| F. Cadastro de cliente. Incluir cadastro de Cliente  |
+|PR|NE|RF02| Alterar cadastro de Cliente  |
+|PR|NE|RF03| Excluir cadastro de Cliente  |
+|PR|NE|RF04| F. Agendamento de serviço. Incluir cadastro de serviço agendado  |
+|PR|NE|RF05| Consultar cadastro de serviço agendado  |
+|PR|NE|RF06| Alterar cadastro de serviço agendado  |
+|PR|NE|RF07| Excluir cadastro de serviço agendado  |
+|PR|NE|RF08| Consultar histórico de serviços do cliente (?)  |
+|PR|NE|RF09| Consultar serviço agendado por período de tempo (tipo, até o dia do agendamento?) |
+|PR|NE|RF10| F. Avaliação do estabelecimento. Incluir avaliação do estabelecimento do qual o serviço foi prestado |
+|PR|NE|RF11| Alterar avaliação do estabelecimento do qual o serviço foi prestado |
+|PR|NE|RF12| Consultar avaliação média do estabelecimento |
+|PR|NE|RF01| -- |
+|PR|NE|RF13| F. Cadastro de estabelecimento. Incluir cadastro de estabelecimento  |
+|PR|NE|RF14| Alterar cadastro de estabelecimento  |
+|PR|NE|RF15| Excluir cadastro de estabelecimento  |
+|PR|NE|RF16| F. Gerenciamento de agendamentos de serviço. Incluir cadastro de serviço  |
+|PR|NE|RF17| Consultar cadastro de serviço agendado |
+|PR|NE|RF18| Alterar cadastro de serviço agendado |
+|PR|NE|RF19| Excluir cadastro de serviço agendado |
+|PR|NE|RF20| Consultar dados de cliente com serviço agendado |
+|PR|NE|RF21| Consultar histórico de serviços agendados |
+|PR|NE|RF22| Consultar serviço agendado por período de tempo |
+
+
+<table>
+  <tr>
+    <th>Funcionalidade</th>
+    <th>PR</th>
+    <th>NE</th>
+    <th>ID</th>
+    <th>Requisito</th>
+  </tr>
+  <tr>
+    <td rowspan="3"><b>F01</b> - Cadastro de cliente</td>
+    <td>PR01</td>
+    <td>NE01</td>
+    <td>RQ01</td>
+    <td>Incluir cadastro de Cliente</td>
+  </tr>
+  <tr>
+    <td>PR02</td>
+    <td>NE02</td>
+    <td>RQ02</td>
+    <td> Alterar cadastro de Cliente</td>
+  </tr>
+  <tr>
+    <td>PR03</td>
+    <td>NE03</td>
+    <td>RQ03</td>
+    <td>Excluir cadastro de Cliente <br></td>
+  </tr>
+</table>
+
+
+
+
+
 
 
 
