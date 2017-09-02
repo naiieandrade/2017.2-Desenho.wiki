@@ -75,3 +75,41 @@
 <img src="https://github.com/naiieandrade/2017.2-Desenho/wiki/imgs/diagramaDeCasosDeUso.png">
 
 [Clique aqui para visualizar a imagem ampliada](https://raw.githubusercontent.com/wiki/naiieandrade/2017.2-Desenho/imgs/diagramaDeCasosDeUso.png)
+
+## 5.1 Atores dos Casos de Uso
+
+| <b>Ator</b> | <b>Descrição</b> |
+| :--- | :--- |
+| Proprietário | Dono do estabelecimento, responsável por cadastrar o estabelecimento na aplicação, além de poder disponibilizar seus serviços. |
+| Funcionário | Trabalhador do estabelecimento e prestador dos serviços do estabelecimento. |
+| Cliente | Parte interessada nos serviços prestados pelos estabelecimentos. |
+
+# 6. Visão Lógica
+
+## 6.1 Diagrama de Classes
+
+## 6.2 Diagrama de Pacotes
+
+# 7. Visão da Implementação
+
+<p align="justify"> No pacote <i>template</i> ficarão todos os arquivos referentes a parte visual do <i>software</i>, que são os arquivos <i>HTML</i> e <i>CSS</i>. Em <i>Python Django</i> a camada <i>template</i> é implementada na biblioteca <i>Models</i> que define modelos de apresentação para dados.</p>
+
+<p align="justify"> O pacote Model mantém o relacionamento entre os objetos e o banco de dados, fazendo as validações necessárias ao sistema. Em Python Django a camada Model oferece uma interface de relacionamento entre as tabelas do banco de dados e o código do programa.</p>
+
+<p align="justify"> O pacote view é responsável por fazer a integração entre o pacote template e model. </p>
+
+# 8. Visão dos Dados
+
+## 8.1 MER(Modelo Entidade Relacionamento)
+
+<img src="https://github.com/naiieandrade/2017.2-Desenho/wiki/imgs/desenhoConceitual.jpg">
+
+[Clique aqui para visualizar a imagem ampliada](https://raw.githubusercontent.com/wiki/naiieandrade/2017.2-Desenho/imgs/desenhoConceitual.jpg)
+
+## 8.2 Dicionário de Dados - DD
+
+### 8.2.1 Entidade: Person
+
+| <b>Atributo</b> |  <b>Domínio</b>  |   <b>Tamanho</b>  | <b>Formato</b> | <b>Descrição</b> |  
+|:---:|:---:|:---:|:---:|:---:|
+|idPerson|Numérico| | | atributo de identificação da pessoa 
