@@ -115,7 +115,7 @@
 |idPerson|Numérico| | | atributo de identificação da pessoa|
 |phonePerson|Texto|14|(xx) 9xxxx-xxxx| número de telefone da pessoa|
 |cpf|Texto|14|xxx.xxx.xxx-xx|cpf da pessoa|
-|birthDate|Texto|5|dd/mm/| data de aniversário|
+|birthDate|Texto|5|dd/mm| data de aniversário|
 |namePerson|Texto|26| | nome da pessoa |
 
 ### 8.2.2 Entidade: Client
