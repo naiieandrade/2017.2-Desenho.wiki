@@ -51,7 +51,7 @@
 
 <p align="justify"> Esse modelo pode ser visto na figura abaixo.</p>
 
-<img src="https://github.com/naiieandrade/2017.2-Desenho/wiki/imgs/mtv.png" >
+<img src="https://github.com/naiieandrade/2017.2-Desenho/wiki/imgs/mtv.png">
 
 
 <p align="justify"> O MTV em Django segue o mesmo padrão da arquitetura MVC que outras linguagens utilizam, só se difere na questão de nomenclatura. A model tanto no MTV quanto no MVC mantém a relação entre os objetos e o banco de dados. A model é utilizada para trabalhar tanto com o banco de dados quanto com a view. O framework Django em sua versão <i>1.11.4</i>  disponibiliza uma biblioteca Models, que ajuda a se trabalhar com o banco de dados de maneira mais rápida. </p>
@@ -70,3 +70,8 @@
 
 <p align="justify"> O <i>software</i> por possuir uma base de dados pessoais bastante pertinente dos clientes, donos e funcionários dos estabelecimentos, deverá manter estes dados em segurança dentro da base de dados do sistema, assim como as credenciais de usuários se tornam necessárias para a filtragem de recursos dentro do <i>software</i>.</p>
 
+# 5. Visão dos Casos de Uso
+
+<img src="https://github.com/naiieandrade/2017.2-Desenho/wiki/imgs/diagramaDeCasosDeUso.png">
+
+[Clique aqui para visualizar a imagem ampliada](https://raw.githubusercontent.com/wiki/naiieandrade/2017.2-Desenho/imgs/diagramaDeCasosDeUso.png)
