@@ -114,3 +114,54 @@
 |:---:|:---:|:---:|:---:|:---:|
 |idPerson|Numérico| | | atributo de identificação da pessoa|
 |phonePerson|Texto|14|(xx) 9xxxx-xxxx| número de telefone da pessoa|
+|cpf|Texto|14|xxx.xxx.xxx-xx|cpf da pessoa|
+|birthDate|Texto|5|dd/mm/| data de aniversário|
+|namePerson|Texto|26| | nome da pessoa |
+
+### 8.2.2 Entidade: Client
+
+| <b>Atributo</b> |  <b>Domínio</b>  |   <b>Tamanho</b>  | <b>Formato</b> | <b>Descrição</b> |  
+|:---:|:---:|:---:|:---:|:---:|
+|emailClient|Texto|26|email@operadora.com| email para login no sistema |
+|passwordClient|Texto|10| | senha para login no sistema |
+
+### 8.2.3 Entidade: Employee
+
+| <b>Atributo</b> |  <b>Domínio</b>  |   <b>Tamanho</b>  | <b>Formato</b> | <b>Descrição</b> |  
+|:---:|:---:|:---:|:---:|:---:|
+|emailEmployee|Texto|26|email@operadora.com | email para login no sistema |
+|passwordEmployee|Texto|10| | senha para login no sistema|
+
+### 8.2.4 Entidade: Owner
+
+| <b>Atributo</b> |  <b>Domínio</b>  |   <b>Tamanho</b>  | <b>Formato</b> | <b>Descrição</b> |  
+|:---:|:---:|:---:|:---:|:---:|
+|cnpj|Texto|18|xx.xxx.xxx/xxxx-xx| atributo de identificação do proprietário |
+
+### 8.2.5 Entidade: Establishment
+
+| <b>Atributo</b> |  <b>Domínio</b>  |   <b>Tamanho</b>  | <b>Formato</b> | <b>Descrição</b> |  
+|:---:|:---:|:---:|:---:|:---:|
+|nameEstablishment||Texto|26| | nome do estabelecimento |
+|endingTime|Texto|5|hh:mm| horário de fechamento do estabelecimento. |
+|openingTime|Texto|5|hh:mm| horário de abertura do estabelecimento. |
+
+### 8.2.6 Entidade: Schedule
+
+| <b>Atributo</b> |  <b>Domínio</b>  |   <b>Tamanho</b>  | <b>Formato</b> | <b>Descrição</b> |  
+|:---:|:---:|:---:|:---:|:---:|
+|hour|Texto|5|hh:mm| horário marcado. |
+|date|Texto|10|hh:mm| data que será realizado o serviço.|
+
+## 8.2.7 Entidade: EmployeePoints
+
+| <b>Atributo</b> |  <b>Domínio</b>  |   <b>Tamanho</b>  | <b>Formato</b> | <b>Descrição</b> |  
+|:---:|:---:|:---:|:---:|:---:|
+|entryTime|Texto|5 |hh:mm |horário de entrada do funcionário no estabelecimento. |
+|exitTime|Texto|5|hh:mm| horário de saída do funcionário do estabelecimento. |
+
+## 8.2.8 Entidade: Service
+
+| <b>Atributo</b> |  <b>Domínio</b>  |   <b>Tamanho</b>  | <b>Formato</b> | <b>Descrição</b> |  
+|:---:|:---:|:---:|:---:|:---:|
+|status|Texto|15 | | status do serviço, se ele está disponível ou não.|
