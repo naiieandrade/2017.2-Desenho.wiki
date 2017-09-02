@@ -112,4 +112,5 @@
 
 | <b>Atributo</b> |  <b>Domínio</b>  |   <b>Tamanho</b>  | <b>Formato</b> | <b>Descrição</b> |  
 |:---:|:---:|:---:|:---:|:---:|
-|idPerson|Numérico| | | atributo de identificação da pessoa 
+|idPerson|Numérico| | | atributo de identificação da pessoa|
+|phonePerson|Texto|14|(xx) 9xxxx-xxxx| número de telefone da pessoa|
