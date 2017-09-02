@@ -53,8 +53,20 @@
 
 <img src="https://github.com/naiieandrade/2017.2-Desenho/wiki/imgs/mtv.png" >
 
+
 <p align="justify"> O MTV em Django segue o mesmo padrão da arquitetura MVC que outras linguagens utilizam, só se difere na questão de nomenclatura. A model tanto no MTV quanto no MVC mantém a relação entre os objetos e o banco de dados. A model é utilizada para trabalhar tanto com o banco de dados quanto com a view. O framework Django em sua versão <i>1.11.4</i>  disponibiliza uma biblioteca Models, que ajuda a se trabalhar com o banco de dados de maneira mais rápida. </p>
 
 <p align="justify"> O template e a view do MTV e MVC respectivamente, possuem as mesmas funções de oferecer uma interface gráfica para o usuário além de ser a representação dos dados em formato específico, gerada a partir da controller.</p>
 
 <p align="justify"> A Controller é utilizada para que seja possível realizar a conexão entre a tela onde o usuário consegue interagir com o software e os dados armazenados do programa, de modo que são realizadas ações relacionadas à manipulação desses dados do banco, como: listar, procurar, alterar, inserir ou deletar informações. Para realizar essas funções os views do Django recebem as requisições HTTP do browser direcionando para aos templates específicos, e, assim, executando os métodos solicitados. </p>
+
+# 4. Metas e Restrições da Arquitetura
+
+<p align="justify"> O sistema a ser desenvolvido será suportado por navegadores web como <i>Mozilla Firefox</i>, <i>Microsoft Edge</i> e <i>Google Chrome</i>, sendo otimizado para este último por conta de possuir recursos, em sua maioria, superiores aos outros navegadores disponíveis no mercado, além de abranger a maior parte dos usuários de navegadores mobile e desktop.</p>
+
+<p align="justify"> O projeto será implementado usando a linguagem de programação <i>Python</i>, em sua terceira versão (Python3), no <i>framework</i> de desenvolvimento Django na versão <i>1.11.4</i> e terá comportamento responsivo, ou seja, o mesmo site da aplicação será otimizado para uso tanto em dispositivos móveis, quanto desktops, utilizando o framework de desenvolvimento <i>front-end Bootstrap 3</i>.</p>
+
+<p align="justify"> Para que o software funcione será necessária conexão com a internet.</p>
+
+<p align="justify"> O <i>software</i> por possuir uma base de dados pessoais bastante pertinente dos clientes, donos e funcionários dos estabelecimentos, deverá manter estes dados em segurança dentro da base de dados do sistema, assim como as credenciais de usuários se tornam necessárias para a filtragem de recursos dentro do <i>software</i>.</p>
+
