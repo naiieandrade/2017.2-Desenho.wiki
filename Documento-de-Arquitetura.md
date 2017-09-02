@@ -2,23 +2,27 @@
 
 ## 1.1 Entidades
 
-<i>Person - </i> Pessoa
-<i>Client - </i> Cliente
-<i>Employee - </i> Funcionário
-<i>Owner - </i> Proprietário
-<i>Establishment - </i> Estabelecimento
-<i>Schedule - </i> Agenda
-<i>EmployeePoints - </i> Pontos dos Funcionários
-<i>Service - </i> Serviço
+| **Inglês** | Português |
+| :--- | :--- |
+| <b><i>Person</i></b> | Pessoa |
+| <b><i>Clien</i></b> | Cliente |
+| <b><i>Employee</i></b> | Funcionário |
+| <b><i>Owner</i></b> | Proprietário |
+| <b><i>Establishment</i></b> | Estabelecimento |
+| <b><i>Schedule</i></b> | Agenda |
+| <b><i>EmployeePoints</i></b> | Ponto dos Funcionários |
+| <b><i>Service</i></b> | Serviço |
 
 ## 1.2 Ligações entre entidades
 
-<i>work - </i> Trabalha
-<i>register - </i> Registra/Cadastra
-<i>has - </i> Tem/Possui
-<i>do - </i> Faz
-<i>contains - </i> Contém
-<i>realize - </i> Realiza
+| **Inglês** | Português |
+| :--- | :--- |
+| <b><i>work</i></b> | Trabalha |
+| <b><i>register</i></b> | <ul><li>Registra</li><li>Cadastra</li></ul>
+| <b><i>has</i></b> | <ul><li>Tem</li><li>Possui</li></ul>
+| <b><i>contains</i></b> | Contém
+| <b><i>do</i></b> | Faz
+| <b><i>realize</i></b> | Realiza
 
 # 2. Introdução
 
