@@ -38,56 +38,49 @@ UC - Casos de Uso
   </tr>
   <tr>
     <td rowspan="3"><b>F01</b> - Cadastro de cliente</td>
-    <td>PR01</td>
+    <td rowspan="3">PR01</td>
     <td>NE01</td>
     <td>RQ01</td>
     <td>Incluir cadastro de Cliente</td>
   </tr>
   <tr>
-    <td>PR01</td>
     <td>NE02</td>
     <td>RQ02</td>
     <td> Alterar cadastro de Cliente</td>
   </tr>
   <tr>
-    <td>PR01</td>
     <td>NE03</td>
     <td>RQ03</td>
     <td>Excluir cadastro de Cliente <br></td>
   </tr>
 <tr>
     <td rowspan="6"><b>F02</b> - Agendamento de serviço</td>
-    <td>PR01</td>
+    <td rowspan="6">PR01</td>
     <td>NE01</td>
     <td>RQ01</td>
     <td>Incluir cadastro de serviço agendado</td>
   </tr>
   <tr>
-    <td>PR02</td>
     <td>NE02</td>
     <td>RQ02</td>
     <td> Consultar cadastro de serviço agendado</td>
   </tr>
   <tr>
-    <td>PR03</td>
     <td>NE03</td>
     <td>RQ03</td>
     <td>Alterar cadastro de serviço agendado <br></td>
   </tr>
   <tr>
-    <td>PR03</td>
     <td>NE03</td>
     <td>RQ03</td>
     <td>Excluir cadastro de serviço agendado <br></td>
   </tr>
   <tr>
-    <td>PR03</td>
     <td>NE03</td>
     <td>RQ03</td>
     <td>Consultar histórico de serviços do cliente(?) <br></td>
   </tr>
   <tr>
-    <td>PR03</td>
     <td>NE03</td>
     <td>RQ03</td>
     <td>Consultar serviço agendado por período de tempo (tipo, até o dia do agendamento?)<br></td>
@@ -133,62 +126,54 @@ UC - Casos de Uso
   </tr>
 <tr>
     <td rowspan="7"><b>F05</b> - Gerenciamento de agendamentos de serviço</td>
-    <td>PR02</td>
+    <td rowspan="7">PR02</td>
     <td>NE01</td>
     <td>RQ01</td>
     <td>Incluir cadastro de serviço</td>
   </tr>
   <tr>
-    <td>PR02</td>
     <td>NE02</td>
     <td>RQ02</td>
     <td>Consultar cadastro de serviço agendado</td>
   </tr>
   <tr>
-    <td>PR03</td>
     <td>NE03</td>
     <td>RQ03</td>
     <td>Alterar cadastro de serviço agendado <br></td>
   </tr>
   <tr>
-    <td>PR03</td>
     <td>NE03</td>
     <td>RQ03</td>
     <td>Excluir cadastro de serviço agendado <br></td>
   </tr>
   <tr>
-    <td>PR03</td>
     <td>NE03</td>
     <td>RQ03</td>
     <td>Consultar dados de cliente com serviço agendado <br></td>
   </tr>
   <tr>
-    <td>PR03</td>
     <td>NE03</td>
     <td>RQ03</td>
     <td>Consultar histórico de serviços agendados <br></td>
   </tr>
   <tr>
-    <td>PR03</td>
     <td>NE03</td>
     <td>RQ03</td>
     <td>Consultar serviço agendado por período de tempo <br></td>
   </tr>
 <tr>
     <td rowspan="3"><b>F06</b> - Notificação de agendamento</td>
-    <td>PR01</td>
+    <td rowspan="3">PR01</td>
     <td>NE01</td>
     <td>RQ01</td>
     <td>-------------</td>
   </tr>
   <tr>
-    <td>PR02</td>
     <td>NE02</td>
     <td>RQ02</td>
     <td>C-do</td>
   </tr>
   <tr>
-    <td>PR03</td>
     <td>NE03</td>
     <td>RQ03</td>
     <td>Alterar cadastro- <br></td>
