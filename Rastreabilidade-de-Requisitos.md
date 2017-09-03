@@ -38,17 +38,15 @@ RF - Requisito Funcional
   <tr>
     <td rowspan="3"><b>F01</b> - Cadastro de cliente</td>
     <td rowspan="3">PR01</td>
-    <td>NE01</td>
+    <td rowspan="3">NE01</td>
     <td>RF01</td>
     <td>Incluir cadastro de Cliente</td>
   </tr>
   <tr>
-    <td>NE02</td>
     <td>RF02</td>
     <td> Alterar cadastro de Cliente</td>
   </tr>
   <tr>
-    <td>NE03</td>
     <td>RF03</td>
     <td>Excluir cadastro de Cliente <br></td>
   </tr>
@@ -60,34 +58,34 @@ RF - Requisito Funcional
     <td>Incluir cadastro de serviço agendado</td>
   </tr>
   <tr>
-    <td>NE02</td>
+    <td>NE01</td>
     <td>RF05</td>
     <td> Consultar cadastro de serviço agendado</td>
   </tr>
   <tr>
-    <td>NE03</td>
+    <td>NE01</td>
     <td>RF06</td>
     <td>Alterar cadastro de serviço agendado <br></td>
   </tr>
   <tr>
-    <td>NE03</td>
+    <td>NE01</td>
     <td>RF07</td>
     <td>Excluir cadastro de serviço agendado <br></td>
   </tr>
   <tr>
-    <td>NE03</td>
+    <td>NE01</td>
     <td>RF08</td>
     <td>Consultar histórico de serviços do cliente(?) <br></td>
   </tr>
   <tr>
-    <td>NE03</td>
+    <td>NE01</td>
     <td>RF09</td>
     <td>Consultar serviço agendado por período de tempo (tipo, até o dia do agendamento?)<br></td>
   </tr>
 <tr>
     <td rowspan="3"><b>F03</b> - Avaliação do estabelecimento</td>
     <td rowspan="3">PR02</td>
-    <td>NE01</td>
+    <td>NE02</td>
     <td>RF01</td>
     <td>Incluir avaliação do estabelecimento do qual o serviço foi prestado</td>
   </tr>
@@ -97,24 +95,24 @@ RF - Requisito Funcional
     <td> Alterar avaliação do estabelecimento do qual o serviço foi prestado</td>
   </tr>
   <tr>
-    <td>NE03</td>
+    <td>NE02</td>
     <td>RF11</td>
     <td>Consultar avaliação média do estabelecimento <br></td>
   </tr>
 <tr>
     <td rowspan="4"><b>F04</b> - Cadastro de estabelecimento</td>
     <td rowspan="4">PR02</td>
-    <td>NE05</td>
+    <td>NE04</td>
     <td>RF12</td>
     <td>Incluir cadastro de estabelecimento</td>
   </tr>
   <tr>
-    <td>NE05</td>
+    <td>NE04</td>
     <td>RF13</td>
     <td>Alterar cadastro de estabelecimento</td>
   </tr>
   <tr>
-    <td>NE02</td>
+    <td>NE04</td>
     <td>RF14</td>
     <td>Excluir cadastro de estabelecimento <br></td>
   </tr>
@@ -126,56 +124,44 @@ RF - Requisito Funcional
 <tr>
     <td rowspan="7"><b>F05</b> - Gerenciamento de agendamentos de serviço</td>
     <td rowspan="7">PR02</td>
-    <td>NE01</td>
+    <td>NE05</td>
     <td>RF16</td>
     <td>Incluir cadastro de serviço</td>
   </tr>
   <tr>
-    <td>NE02</td>
+    <td>NE05</td>
     <td>RF17</td>
     <td>Consultar cadastro de serviço agendado</td>
   </tr>
   <tr>
-    <td>NE03</td>
+    <td>NE05</td>
     <td>RF18</td>
     <td>Alterar cadastro de serviço agendado <br></td>
   </tr>
   <tr>
-    <td>NE03</td>
+    <td>NE05</td>
     <td>RF19</td>
     <td>Excluir cadastro de serviço agendado <br></td>
   </tr>
   <tr>
-    <td>NE03</td>
+    <td>NE05</td>
     <td>RF20</td>
     <td>Consultar dados de cliente com serviço agendado <br></td>
   </tr>
   <tr>
-    <td>NE03</td>
+    <td>NE05</td>
     <td>RF1</td>
     <td>Consultar histórico de serviços agendados <br></td>
   </tr>
   <tr>
-    <td>NE03</td>
+    <td>NE05</td>
     <td>RF22</td>
     <td>Consultar serviço agendado por período de tempo <br></td>
   </tr>
-<tr>
-    <td rowspan="3"><b>F06</b> - Notificação de agendamento</td>
-    <td rowspan="3">PR01</td>
-    <td>NE01</td>
-    <td>RF23</td>
-    <td>-------------</td>
-  </tr>
   <tr>
-    <td>NE02</td>
-    <td>RF24</td>
-    <td>C-do</td>
-  </tr>
-  <tr>
-    <td>NE03</td>
-    <td>RF25</td>
-    <td>Alterar cadastro- <br></td>
+    <td>NE05</td>
+    <td>RF22</td>
+    <td>Notificar cliente com confirmação de agendamento <br></td>
   </tr>
 </table>
 
