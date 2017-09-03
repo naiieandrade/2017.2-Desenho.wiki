@@ -1,6 +1,6 @@
 ## Elicitação de Requisitos
 
-<p align = "justify">Para elicitação de requisitos foram utilizados de questionários e entrevistas informais.
+<p align = "justify">Para elicitação de requisitos foram utilizados técnicas de <i>brainstorming</i>, prototipagem, aplicação de questionário e entrevistas informais.
 
 ## Análise de Mercado
 
