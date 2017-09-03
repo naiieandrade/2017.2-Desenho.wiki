@@ -88,7 +88,9 @@
 
 ## 6.1 Diagrama de Classes
 
-## 6.2 Diagrama de Pacotes
+<img src="https://github.com/naiieandrade/2017.2-Desenho/wiki/imgs/diagramaDeClasse.png">
+
+[Clique aqui para visualizar a imagem ampliada](https://raw.githubusercontent.com/wiki/naiieandrade/2017.2-Desenho/imgs/diagramaDeClasse.png)
 
 # 7. Visão da Implementação
 
