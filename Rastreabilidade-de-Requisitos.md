@@ -6,6 +6,8 @@ NE - Necessidade
 
 RF - Requisito Funcional
 
+F - Funcionalidade
+
 
 ## 2. Definição do Problema
 
@@ -121,7 +123,29 @@ RF - Requisito Funcional
     <td>Consultar estabelecimento cadastrado <br></td>
   </tr>
 <tr>
-    <td rowspan="8"><b>F05</b> - Gerenciamento de agendamentos de serviço</td>
+    <td rowspan="4"><b>F05</b> - Cadastro de profissional</td>
+    <td rowspan="4">PR02</td>
+    <td>NE04</td>
+    <td>RF12</td>
+    <td>Incluir cadastro de profissional</td>
+  </tr>
+  <tr>
+    <td>NE04</td>
+    <td>RF13</td>
+    <td>Alterar cadastro de profissional</td>
+  </tr>
+  <tr>
+    <td>NE04</td>
+    <td>RF14</td>
+    <td>Excluir cadastro de profissional<br></td>
+  </tr>
+  <tr>
+    <td>NE02</td>
+    <td>RF15</td>
+    <td>Consultar profissional cadastrado <br></td>
+  </tr>
+<tr>
+    <td rowspan="8"><b>F06</b> - Gerenciamento de agendamentos de serviço</td>
     <td rowspan="8">PR02</td>
     <td rowspan="8">NE04</td>
     <td>RF16</td>
