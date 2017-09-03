@@ -28,43 +28,6 @@ UC - Casos de Uso
 
 ## 5. Requisitos Funcionais
 
-|ID|Funcionalidades|
-|--|--|
-|F01| Cadastro de cliente |
-|F02| Agendamento de serviço  |
-|F03| Avaliação do estabelecimento |
-|F04| Cadastro de estabelecimento |
-|F05| Gerenciamento de agendamentos de serviço  |
-|F06| Notificação de agendamento |
-
-
-|FN|PR|NE|ID| Requisitos | 
-|--|--|--|--|-------------|
-|PR|NE|RF01| F. Cadastro de cliente. Incluir cadastro de Cliente  |
-|PR|NE|RF02| Alterar cadastro de Cliente  |
-|PR|NE|RF03| Excluir cadastro de Cliente  |
-|PR|NE|RF04| F. Agendamento de serviço. Incluir cadastro de serviço agendado  |
-|PR|NE|RF05| Consultar cadastro de serviço agendado  |
-|PR|NE|RF06| Alterar cadastro de serviço agendado  |
-|PR|NE|RF07| Excluir cadastro de serviço agendado  |
-|PR|NE|RF08| Consultar histórico de serviços do cliente (?)  |
-|PR|NE|RF09| Consultar serviço agendado por período de tempo (tipo, até o dia do agendamento?) |
-|PR|NE|RF10| F. Avaliação do estabelecimento. Incluir avaliação do estabelecimento do qual o serviço foi prestado |
-|PR|NE|RF11| Alterar avaliação do estabelecimento do qual o serviço foi prestado |
-|PR|NE|RF12| Consultar avaliação média do estabelecimento |
-|PR|NE|RF01| -- |
-|PR|NE|RF13| F. Cadastro de estabelecimento. Incluir cadastro de estabelecimento  |
-|PR|NE|RF14| Alterar cadastro de estabelecimento  |
-|PR|NE|RF15| Excluir cadastro de estabelecimento  |
-|PR|NE|RF16| F. Gerenciamento de agendamentos de serviço. Incluir cadastro de serviço  |
-|PR|NE|RF17| Consultar cadastro de serviço agendado |
-|PR|NE|RF18| Alterar cadastro de serviço agendado |
-|PR|NE|RF19| Excluir cadastro de serviço agendado |
-|PR|NE|RF20| Consultar dados de cliente com serviço agendado |
-|PR|NE|RF21| Consultar histórico de serviços agendados |
-|PR|NE|RF22| Consultar serviço agendado por período de tempo |
-
-
 <table>
   <tr>
     <th>Funcionalidade</th>
@@ -81,13 +44,13 @@ UC - Casos de Uso
     <td>Incluir cadastro de Cliente</td>
   </tr>
   <tr>
-    <td>PR02</td>
+    <td>PR01</td>
     <td>NE02</td>
     <td>RQ02</td>
     <td> Alterar cadastro de Cliente</td>
   </tr>
   <tr>
-    <td>PR03</td>
+    <td>PR01</td>
     <td>NE03</td>
     <td>RQ03</td>
     <td>Excluir cadastro de Cliente <br></td>
@@ -131,51 +94,46 @@ UC - Casos de Uso
   </tr>
 <tr>
     <td rowspan="3"><b>F03</b> - Avaliação do estabelecimento</td>
-    <td>PR01</td>
+    <td rowspan="3">PR02</td>
     <td>NE01</td>
     <td>RQ01</td>
     <td>Incluir avaliação do estabelecimento do qual o serviço foi prestado</td>
   </tr>
   <tr>
-    <td>PR02</td>
     <td>NE02</td>
     <td>RQ02</td>
     <td> Alterar avaliação do estabelecimento do qual o serviço foi prestado</td>
   </tr>
   <tr>
-    <td>PR03</td>
     <td>NE03</td>
     <td>RQ03</td>
     <td>Consultar avaliação média do estabelecimento <br></td>
   </tr>
 <tr>
     <td rowspan="4"><b>F04</b> - Cadastro de estabelecimento</td>
-    <td>PR01</td>
-    <td>NE01</td>
+    <td rowspan="4">PR02</td>
+    <td>NE05</td>
     <td>RQ01</td>
     <td>Incluir cadastro de estabelecimento</td>
   </tr>
   <tr>
-    <td>PR02</td>
-    <td>NE02</td>
+    <td>NE05</td>
     <td>RQ02</td>
     <td>Alterar cadastro de estabelecimento</td>
   </tr>
   <tr>
-    <td>PR03</td>
-    <td>NE03</td>
+    <td>NE05</td>
     <td>RQ03</td>
     <td>Consultar estabelecimento cadastrado <br></td>
   </tr>
   <tr>
-    <td>PR03</td>
-    <td>NE03</td>
+    <td>NE05</td>
     <td>RQ03</td>
     <td>Excluir cadastro de estabelecimento <br></td>
   </tr>
 <tr>
-    <td rowspan="7"><b>F04</b> - Gerenciamento de agendamentos de serviço</td>
-    <td>PR01</td>
+    <td rowspan="7"><b>F05</b> - Gerenciamento de agendamentos de serviço</td>
+    <td>PR02</td>
     <td>NE01</td>
     <td>RQ01</td>
     <td>Incluir cadastro de serviço</td>
@@ -216,7 +174,25 @@ UC - Casos de Uso
     <td>RQ03</td>
     <td>Consultar serviço agendado por período de tempo <br></td>
   </tr>
-
+<tr>
+    <td rowspan="3"><b>F06</b> - Notificação de agendamento</td>
+    <td>PR01</td>
+    <td>NE01</td>
+    <td>RQ01</td>
+    <td>-------------</td>
+  </tr>
+  <tr>
+    <td>PR02</td>
+    <td>NE02</td>
+    <td>RQ02</td>
+    <td>C-do</td>
+  </tr>
+  <tr>
+    <td>PR03</td>
+    <td>NE03</td>
+    <td>RQ03</td>
+    <td>Alterar cadastro- <br></td>
+  </tr>
 </table>
 
 
