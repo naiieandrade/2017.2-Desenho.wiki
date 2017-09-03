@@ -52,41 +52,36 @@ F - Funcionalidade
     <td>Excluir cadastro de Cliente <br></td>
   </tr>
 <tr>
-    <td rowspan="6"><b>F02</b> - Agendamento de serviço</td>
-    <td rowspan="6">PR01</td>
-    <td>NE01</td>
+    <td rowspan="7"><b>F02</b> - Agendamento de serviço</td>
+    <td rowspan="7">PR01</td>
+    <td rowspan="6">NE01</td>
     <td>RF04</td>
     <td>Incluir cadastro de serviço agendado</td>
   </tr>
   <tr>
-    <td>NE01</td>
     <td>RF05</td>
     <td> Consultar cadastro de serviço agendado</td>
   </tr>
   <tr>
-    <td>NE01</td>
     <td>RF06</td>
     <td>Alterar cadastro de serviço agendado <br></td>
   </tr>
   <tr>
-    <td>NE01</td>
     <td>RF07</td>
     <td>Excluir cadastro de serviço agendado <br></td>
   </tr>
   <tr>
-    <td>NE01</td>
     <td>RF08</td>
-    <td>Escolher profissional para determinado serviço <br></td>
+    <td>Consultar serviço em aberto até a data agendada <br></td>
   </tr>
   <tr>
-    <td>NE01</td>
     <td>RF08</td>
     <td>Consultar histórico de serviços do cliente <br></td>
   </tr>
   <tr>
-    <td>NE01</td>
+    <td>NE03</td>
     <td>RF09</td>
-    <td>Consultar serviço em aberto até a data agendada <br></td>
+    <td>Escolher profissional para determinado serviço <br></td>
   </tr>
 <tr>
     <td rowspan="3"><b>F03</b> - Avaliação do estabelecimento</td>
