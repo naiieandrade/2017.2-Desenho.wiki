@@ -28,5 +28,6 @@
 
 * [Descrição Arquitetural](https://github.com/naiieandrade/2017.2-Desenho/wiki/Documento-de-Arquitetura)
   - [Diagrama de Casos de Uso](https://github.com/naiieandrade/2017.2-Desenho/wiki/Diagrama-De-Caso-de-Uso)
-  - [Diagrama de Classes](https://github.com/naiieandrade/2017.2-Desenho/wiki/Diagrama-De-Classe)
-  - [Modelagem de Banco e Dicionário de Dados de Banco de Dados 💩](https://github.com/naiieandrade/2017.2-Desenho/wiki/Banco-de-Dados)
+  - [Diagrama de Classes](https://github.com/naiieandrade/2017.2-Desenho/wiki/Diagrama-De-Classe)    
+  - [Diagrama de Sequência](https://github.com/naiieandrade/2017.2-Desenho/wiki/Diagrama-de-Sequ%C3%AAncia)
+  - [Modelagem de Banco e Dicionário de Dados de Banco de Dados 💩](https://github.com/naiieandrade/2017.2-Desenho/wiki/Banco-de-Dados)    
