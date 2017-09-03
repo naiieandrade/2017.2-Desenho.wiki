@@ -1,6 +1,6 @@
 # Cronograma
 
-Abaixo temos o cronograma dividido de acordo com os pacotes de entrega em seus respectivos pontos de controle.
+Abaixo temos o cronograma dividido de acordo com os pacotes de entrega em seus respectivos pontos de controle relacionados ao Trabalho 1 de Desenho de Software.
 
 <a href="https://imgur.com/eYRFVWI"><img src="https://i.imgur.com/eYRFVWI.png?1" title="source: imgur.com" /></a>
 
