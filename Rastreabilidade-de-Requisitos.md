@@ -162,15 +162,15 @@ F - Funcionalidade
     <td>Consultar dados de cliente com serviço agendado <br></td>
   </tr>
   <tr>
-    <td>RF1</td>
+    <td>RF26</td>
     <td>Consultar histórico de serviços agendados <br></td>
   </tr>
   <tr>
-    <td>RF26</td>
+    <td>RF27</td>
     <td>Consultar serviço agendado por período de tempo <br></td>
   </tr>
   <tr>
-    <td>RF27</td>
+    <td>RF28</td>
     <td>Notificar cliente com confirmação de agendamento <br></td>
   </tr>
 </table>
