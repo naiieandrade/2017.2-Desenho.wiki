@@ -13,8 +13,8 @@ F - Funcionalidade
 
 |ID|O Problema|Afeta|Cujo Impacto|Uma boa Solução seria|
 |-------------|----------|-----|------------|---------------------|
-|PR01| O problema de encontrar serviços que atendam as suas necessidades | As pessoas que precisam de tais serviços |  |Uma boa solução seria o desenvolvimento de um software que auxilie as pessoas interessadas em encontrar e agendar determinados serviços |
-|PR02| O problema de divulgar e organizar o atendimento dos serviços prestados|As pessoas que prestam tais serviços ||Uma boa solução seria o desenvolvimento de um software que auxilie o estabelecimento e profissionais a organizar e gerenciar serviços agendados online|
+|PR01| O problema de encontrar serviços que atendam as suas necessidades | As pessoas que precisam de tais serviços | A ineficácia de uma busca por um estabelecimento ou serviço que atenda as necessidades |Uma boa solução seria o desenvolvimento de um software que auxilie as pessoas interessadas em encontrar e agendar determinados serviços |
+|PR02| O problema de divulgar e organizar o atendimento dos serviços prestados|As pessoas que prestam tais serviços | Falta de gerenciamento e controle da agenda dos serviços |Uma boa solução seria o desenvolvimento de um software que auxilie o estabelecimento e profissionais a organizar e gerenciar serviços agendados online|
 
 ## 3. Identificar Necessidades
 
