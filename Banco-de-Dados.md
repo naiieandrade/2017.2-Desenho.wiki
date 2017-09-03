@@ -29,6 +29,8 @@
 |:---:|:---:|:---:|:---:|:---:|
 |email_employee|Texto|26|email@operadora.com | email para login no sistema |
 |password_employee|Texto|10| | senha para login no sistema|
+|entry_time|Texto|5 |hh:mm |horário de entrada do funcionário no estabelecimento. |
+|exit_time|Texto|5|hh:mm| horário de saída do funcionário do estabelecimento. |
 
 ### 2.1.4 Entidade: Owner
 
@@ -51,14 +53,7 @@
 |hour|Texto|5|hh:mm| horário marcado. |
 |date|Texto|10|hh:mm| data que será realizado o serviço.|
 
-## 2.1.7 Entidade: Employee_Points
-
-| <b>Atributo</b> |  <b>Domínio</b>  |   <b>Tamanho</b>  | <b>Formato</b> | <b>Descrição</b> |  
-|:---:|:---:|:---:|:---:|:---:|
-|entry_time|Texto|5 |hh:mm |horário de entrada do funcionário no estabelecimento. |
-|exit_time|Texto|5|hh:mm| horário de saída do funcionário do estabelecimento. |
-
-## 2.1.8 Entidade: Service
+## 2.1.7 Entidade: Service
 
 | <b>Atributo</b> |  <b>Domínio</b>  |   <b>Tamanho</b>  | <b>Formato</b> | <b>Descrição</b> |  
 |:---:|:---:|:---:|:---:|:---:|
