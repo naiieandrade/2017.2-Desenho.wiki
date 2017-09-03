@@ -6,7 +6,7 @@
 
 * [5W2H](https://github.com/naiieandrade/2017.2-Desenho/wiki/5W2H)
   - *What?*
-    - [Análise de Mercado](https://github.com/naiieandrade/2017.2-Desenho/wiki/An%C3%A1lise-de-Mercado)
+    - [Elicitação de Requisitos](https://github.com/naiieandrade/2017.2-Desenho/wiki/Elicita%C3%A7%C3%A3o-de-Requisitos)
     - [Rastreabilidade de Requisitos](https://github.com/naiieandrade/2017.2-Desenho/wiki/Rastreabilidade-de-Requisitos)
     - [Planejamento da Release](https://github.com/naiieandrade/2017.2-Desenho/wiki/Planejamento-da-Release)
     - [Canvas](https://github.com/naiieandrade/2017.2-Desenho/wiki/Canvas)
