@@ -92,49 +92,132 @@ UC - Casos de Uso
     <td>RQ03</td>
     <td>Excluir cadastro de Cliente <br></td>
   </tr>
+<tr>
+    <td rowspan="6"><b>F02</b> - Agendamento de serviço</td>
+    <td>PR01</td>
+    <td>NE01</td>
+    <td>RQ01</td>
+    <td>Incluir cadastro de serviço agendado</td>
+  </tr>
+  <tr>
+    <td>PR02</td>
+    <td>NE02</td>
+    <td>RQ02</td>
+    <td> Consultar cadastro de serviço agendado</td>
+  </tr>
+  <tr>
+    <td>PR03</td>
+    <td>NE03</td>
+    <td>RQ03</td>
+    <td>Alterar cadastro de serviço agendado <br></td>
+  </tr>
+  <tr>
+    <td>PR03</td>
+    <td>NE03</td>
+    <td>RQ03</td>
+    <td>Excluir cadastro de serviço agendado <br></td>
+  </tr>
+  <tr>
+    <td>PR03</td>
+    <td>NE03</td>
+    <td>RQ03</td>
+    <td>Consultar histórico de serviços do cliente(?) <br></td>
+  </tr>
+  <tr>
+    <td>PR03</td>
+    <td>NE03</td>
+    <td>RQ03</td>
+    <td>Consultar serviço agendado por período de tempo (tipo, até o dia do agendamento?)<br></td>
+  </tr>
+<tr>
+    <td rowspan="3"><b>F03</b> - Avaliação do estabelecimento</td>
+    <td>PR01</td>
+    <td>NE01</td>
+    <td>RQ01</td>
+    <td>Incluir avaliação do estabelecimento do qual o serviço foi prestado</td>
+  </tr>
+  <tr>
+    <td>PR02</td>
+    <td>NE02</td>
+    <td>RQ02</td>
+    <td> Alterar avaliação do estabelecimento do qual o serviço foi prestado</td>
+  </tr>
+  <tr>
+    <td>PR03</td>
+    <td>NE03</td>
+    <td>RQ03</td>
+    <td>Consultar avaliação média do estabelecimento <br></td>
+  </tr>
+<tr>
+    <td rowspan="4"><b>F04</b> - Cadastro de estabelecimento</td>
+    <td>PR01</td>
+    <td>NE01</td>
+    <td>RQ01</td>
+    <td>Incluir cadastro de estabelecimento</td>
+  </tr>
+  <tr>
+    <td>PR02</td>
+    <td>NE02</td>
+    <td>RQ02</td>
+    <td>Alterar cadastro de estabelecimento</td>
+  </tr>
+  <tr>
+    <td>PR03</td>
+    <td>NE03</td>
+    <td>RQ03</td>
+    <td>Consultar estabelecimento cadastrado <br></td>
+  </tr>
+  <tr>
+    <td>PR03</td>
+    <td>NE03</td>
+    <td>RQ03</td>
+    <td>Excluir cadastro de estabelecimento <br></td>
+  </tr>
+<tr>
+    <td rowspan="7"><b>F04</b> - Gerenciamento de agendamentos de serviço</td>
+    <td>PR01</td>
+    <td>NE01</td>
+    <td>RQ01</td>
+    <td>Incluir cadastro de serviço</td>
+  </tr>
+  <tr>
+    <td>PR02</td>
+    <td>NE02</td>
+    <td>RQ02</td>
+    <td>Consultar cadastro de serviço agendado</td>
+  </tr>
+  <tr>
+    <td>PR03</td>
+    <td>NE03</td>
+    <td>RQ03</td>
+    <td>Alterar cadastro de serviço agendado <br></td>
+  </tr>
+  <tr>
+    <td>PR03</td>
+    <td>NE03</td>
+    <td>RQ03</td>
+    <td>Excluir cadastro de serviço agendado <br></td>
+  </tr>
+  <tr>
+    <td>PR03</td>
+    <td>NE03</td>
+    <td>RQ03</td>
+    <td>Consultar dados de cliente com serviço agendado <br></td>
+  </tr>
+  <tr>
+    <td>PR03</td>
+    <td>NE03</td>
+    <td>RQ03</td>
+    <td>Consultar histórico de serviços agendados <br></td>
+  </tr>
+  <tr>
+    <td>PR03</td>
+    <td>NE03</td>
+    <td>RQ03</td>
+    <td>Consultar serviço agendado por período de tempo <br></td>
+  </tr>
+
 </table>
 
 
-
-
-
-
-
-
-## 7. Necessidades X Requisitos do Sistema
-
-|        |RF01|RF02|RF03|RF04|RF05|RF06|RF07|RF08|RF09|RF10|RF11|RF12|RF13|RF14|RF15|RF16|RF17
-|--------|----|----|----|----|----|----|----|----|----|----|----|----|----|----|----|----|---|
-|**NE01**|    |    |    |    |    |    |    |    |    |    |    |  X |    |    |    |    |   |
-|**NE02**|  X |    |    |    |    |    |    |    |    |    |    |    |    |    |    |    |   |
-|**NE03**|    |    |    |    |    |    |    |    |    |    | X  |    |    |    |    |    |   |
-|**NE04**|    |    |    |  X | X  |    |    |    |    |    |    |    |    |    |    |    |   |
-|**NE05**|    |    | X  |    |    |    |    |    |    |    |    |    |    |    |    |    |   |
-|**NE06**|    |    |    |    |    |  X |  X |  X |    |    |    |    | X  |    |    |    |   |
-|**NE07**|    |    |    |    |    |    |    |    |    |    |  X |    |    | X  | X  |  X |   |
-|**NE08**|    |    |    |    |    |    |    |    |    | X  |    |    |    |    |    |    |   |
-|**NE09**|  X |    |    |    |    |    |    |    |    |    |    |    |    |    |    |    |   |
-|**NE10**|    | X  |    |    |    |    |    |    |    |    |    |    |    |    |    |    |   |
-|**NE11**|    |    |    |    |    |    |    |    |    |    |    |    |    |    |    |    | X |
-
-## 8. Requisitos do Sistema X Casos de Uso
-
-|        |UC01|UC02|UC03|UC04|UC05|UC06|UC07|UC08|UC09|UC10|UC11|UC12|UC13|UC14|
-|--------|----|----|----|----|----|----|----|----|----|----|----|----|----|----|
-|**RF01**|  X |    |    |    |    |    |    |    |    |    |    |    |    |    |
-|**RF02**|    | X  |    |    |    |    |    |    |    |    |    |    |    |    |
-|**RF03**|    |    |  X |    |    |    |    |    |    |    |    |    |    |    |
-|**RF04**|    |    |    |    |  X |  X | X  |    |    |    |    |    |  X |    |
-|**RF05**|    |    |    |    |  X |  X | X  |    |    |    |    |    |    |    |
-|**RF06**|    |    |    |    |    |    |    | X  |    |    |    |    |    |    |
-|**RF07**|    |    |    |    |    |    |    | X  |    |    |    |    |    |    |
-|**RF08**|    |    |    |    |    |    |    | X  |    |    |    |    |    |    |
-|**RF09**|    |    |    |    |    |    |    |    |    |    |    |    |    |    |
-|**RF10**|    |    |    |    |    |    |    |    |    |    |    |    |    |    |
-|**RF11**|    |    |    |    |    |    |    |    | X  |    |    |    |    |    |
-|**RF12**|    |    |    |    |    |    |    |    |    |    |    |    |    |  X |
-|**RF13**|    |    |    |    |    |    |    | X  |    |    |    |    |    |    |
-|**RF14**|    |    |    |    |    |    |    |    |  X | X  | X  | X  |    |    |
-|**RF15**|    |    |    |    |    |    |    |    |  X | X  | X  | X  |    |    |
-|**RF16**|    |    |    |    |    |    |    |    |  X | X  | X  | X  |    |    |
-|**RF17**|    |    |    |  X |    |    |    |    |    |    |    |    |    |    |
+## Matriz de rastreabilidade
