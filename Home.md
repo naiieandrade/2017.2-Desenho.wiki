@@ -1,3 +1,6 @@
+![Minuta Logo](https://raw.githubusercontent.com/wiki/naiieandrade/2017.2-Desenho/imgs/minuta_logo.png)
+
+
 ## Equipe 
 
 | Nome |  E-mail  |   Github  |  
