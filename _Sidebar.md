@@ -31,4 +31,4 @@
   - [Diagrama de Classes](https://github.com/naiieandrade/2017.2-Desenho/wiki/Diagrama-De-Classe)    
   - [Diagrama de Sequência](https://github.com/naiieandrade/2017.2-Desenho/wiki/Diagrama-de-Sequ%C3%AAncia)
   - [Modelagem de Banco e Dicionário de Dados de Banco de Dados 💩](https://github.com/naiieandrade/2017.2-Desenho/wiki/Banco-de-Dados)
-  - [NFR <i class="em em-cloud"></i> ](https://github.com/naiieandrade/2017.2-Desenho/wiki/NFR)    
+  - [NFR <i class="em-cloud"></i> ](https://github.com/naiieandrade/2017.2-Desenho/wiki/NFR)    
