@@ -19,11 +19,10 @@ RF - Requisito Funcional
 |ID| Necessidade | Solução Atual| Solução Proposta |
 |--|-------------|--------------|------------------|
 |NE01| Poder marcar com antecedência serviços| Ir pessoalmente ao estabelecimento para marcar, por ligação ou mensagem| Um sistema da qual possa escolher o horário e data disponível para tal serviço |
-|NE02| Ter a opção de buscar por serviços e/ou estabelecimentos específicos | - | - |
+|NE02| Ter a opção de buscar por serviços personalizados e/ou estabelecimentos específicos | Pesquisa de estabelecimentos entre conhecidos e por recomendação ou pesquisa na internet | Poder ver a avaliação de estabelecimentos e seus respectivos serviços disponíveis |
 |NE03| Ter a opção de escolher o profissional de sua preferência | Ir ao local para marcar e escolher ou marcar diretamente com o profissional | Um sistema do qual seja possível escolher o profissional de sua preferência e tenha acesso a sua disponibilidade de agenda |
-|NE04| Controlar estabelecimento | Horários são anotados em cadernos, agendas ou anotadas em celulares para organizar os horários dos clientes| Gerenciar todos os clientes e os serviços de suas preferências |
-|NE05| Gerenciar serviços marcados | Geralmente é enviado uma mensagem um dia antes ou ligam para confirmar o horário do cliente | - |
-|NE06| Ter a opção de ver a classificação do estabelecimento desejado | - | - |
+|NE04|  Gerenciar serviços marcados| Horários são anotados em cadernos, agendas ou anotadas em celulares para organizar e confirmar os horários dos clientes | Gerenciar todos os clientes e os serviços de suas preferências |
+
 
 ## 4. Requisitos Funcionais
 
@@ -122,44 +121,37 @@ RF - Requisito Funcional
     <td>Consultar estabelecimento cadastrado <br></td>
   </tr>
 <tr>
-    <td rowspan="7"><b>F05</b> - Gerenciamento de agendamentos de serviço</td>
-    <td rowspan="7">PR02</td>
-    <td>NE05</td>
+    <td rowspan="8"><b>F05</b> - Gerenciamento de agendamentos de serviço</td>
+    <td rowspan="8">PR02</td>
+    <td rowspan="8">NE04</td>
     <td>RF16</td>
     <td>Incluir cadastro de serviço</td>
   </tr>
   <tr>
-    <td>NE05</td>
     <td>RF17</td>
     <td>Consultar cadastro de serviço agendado</td>
   </tr>
   <tr>
-    <td>NE05</td>
     <td>RF18</td>
     <td>Alterar cadastro de serviço agendado <br></td>
   </tr>
   <tr>
-    <td>NE05</td>
     <td>RF19</td>
     <td>Excluir cadastro de serviço agendado <br></td>
   </tr>
   <tr>
-    <td>NE05</td>
     <td>RF20</td>
     <td>Consultar dados de cliente com serviço agendado <br></td>
   </tr>
   <tr>
-    <td>NE05</td>
     <td>RF1</td>
     <td>Consultar histórico de serviços agendados <br></td>
   </tr>
   <tr>
-    <td>NE05</td>
     <td>RF22</td>
     <td>Consultar serviço agendado por período de tempo <br></td>
   </tr>
   <tr>
-    <td>NE05</td>
     <td>RF22</td>
     <td>Notificar cliente com confirmação de agendamento <br></td>
   </tr>
