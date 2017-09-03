@@ -76,12 +76,17 @@ F - Funcionalidade
   <tr>
     <td>NE01</td>
     <td>RF08</td>
-    <td>Consultar histórico de serviços do cliente(?) <br></td>
+    <td>Escolher profissional para determinado serviço <br></td>
+  </tr>
+  <tr>
+    <td>NE01</td>
+    <td>RF08</td>
+    <td>Consultar histórico de serviços do cliente <br></td>
   </tr>
   <tr>
     <td>NE01</td>
     <td>RF09</td>
-    <td>Consultar serviço agendado por período de tempo (tipo, até o dia do agendamento?)<br></td>
+    <td>Consultar serviço em aberto até a data agendada <br></td>
   </tr>
 <tr>
     <td rowspan="3"><b>F03</b> - Avaliação do estabelecimento</td>
@@ -125,7 +130,7 @@ F - Funcionalidade
 <tr>
     <td rowspan="4"><b>F05</b> - Cadastro de profissional</td>
     <td rowspan="4">PR02</td>
-    <td>NE04</td>
+    <td>NE03</td>
     <td>RF12</td>
     <td>Incluir cadastro de profissional</td>
   </tr>
