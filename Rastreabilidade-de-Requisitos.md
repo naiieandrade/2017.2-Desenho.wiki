@@ -87,78 +87,78 @@ F - Funcionalidade
     <td rowspan="3"><b>F03</b> - Avaliação do estabelecimento</td>
     <td rowspan="3">PR02</td>
     <td rowspan="3">NE02</td>
-    <td>RF01</td>
+    <td>RF10</td>
     <td>Incluir avaliação do estabelecimento do qual o serviço foi prestado</td>
   </tr>
   <tr>
-    <td>RF10</td>
+    <td>RF11</td>
     <td> Alterar avaliação do estabelecimento do qual o serviço foi prestado</td>
   </tr>
   <tr>
-    <td>RF11</td>
+    <td>RF12</td>
     <td>Consultar avaliação média do estabelecimento <br></td>
   </tr>
 <tr>
     <td rowspan="4"><b>F04</b> - Cadastro de estabelecimento</td>
     <td rowspan="4">PR02</td>
     <td rowspan="3">NE04</td>
-    <td>RF12</td>
+    <td>RF13</td>
     <td>Incluir cadastro de estabelecimento</td>
   </tr>
   <tr>
-    <td>RF13</td>
+    <td>RF14</td>
     <td>Alterar cadastro de estabelecimento</td>
   </tr>
   <tr>
-    <td>RF14</td>
+    <td>RF15</td>
     <td>Excluir cadastro de estabelecimento <br></td>
   </tr>
   <tr>
     <td>NE02</td>
-    <td>RF15</td>
+    <td>RF16</td>
     <td>Consultar estabelecimento cadastrado <br></td>
   </tr>
 <tr>
     <td rowspan="4"><b>F05</b> - Cadastro de profissional</td>
     <td rowspan="4">PR02</td>
-    <td rowspan="4">NE04</td>
-    <td>RF12</td>
+    <td rowspan="3">NE04</td>
+    <td>RF17</td>
     <td>Incluir cadastro de profissional</td>
   </tr>
   <tr>
-    <td>RF13</td>
+    <td>RF18</td>
     <td>Alterar cadastro de profissional</td>
   </tr>
   <tr>
-    <td>RF14</td>
+    <td>RF19</td>
     <td>Excluir cadastro de profissional<br></td>
   </tr>
   <tr>
     <td>NE03</td>
-    <td>RF15</td>
+    <td>RF20</td>
     <td>Consultar profissional cadastrado <br></td>
   </tr>
 <tr>
     <td rowspan="8"><b>F06</b> - Gerenciamento de agendamentos de serviço</td>
     <td rowspan="8">PR02</td>
     <td rowspan="8">NE04</td>
-    <td>RF16</td>
+    <td>RF21</td>
     <td>Incluir cadastro de serviço</td>
   </tr>
   <tr>
-    <td>RF17</td>
+    <td>RF22</td>
     <td>Consultar cadastro de serviço agendado</td>
   </tr>
   <tr>
-    <td>RF18</td>
+    <td>RF23</td>
     <td>Alterar cadastro de serviço agendado <br></td>
   </tr>
   <tr>
-    <td>RF19</td>
+    <td>RF24</td>
     <td>Excluir cadastro de serviço agendado <br></td>
   </tr>
   <tr>
-    <td>RF20</td>
+    <td>RF25</td>
     <td>Consultar dados de cliente com serviço agendado <br></td>
   </tr>
   <tr>
@@ -166,11 +166,11 @@ F - Funcionalidade
     <td>Consultar histórico de serviços agendados <br></td>
   </tr>
   <tr>
-    <td>RF22</td>
+    <td>RF26</td>
     <td>Consultar serviço agendado por período de tempo <br></td>
   </tr>
   <tr>
-    <td>RF22</td>
+    <td>RF27</td>
     <td>Notificar cliente com confirmação de agendamento <br></td>
   </tr>
 </table>
