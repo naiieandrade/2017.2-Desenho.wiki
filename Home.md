@@ -1,5 +1,9 @@
 ![Minuta Logo](https://raw.githubusercontent.com/wiki/naiieandrade/2017.2-Desenho/imgs/minuta_logo.png)
 
+<p align = "justify">Minuta tem a finalidade de facilitar o <i>match</i> " :heart: " entre prestadores de serviços e os clientes que desejam encontrar serviços personalizados que atendam as suas necessidades! Oferece o gerenciamento dos serviços, tanto dos profissionais como dos clientes! Além de oferecer simplicidade no uso e maior visibilidade do negócio!</p>
+
+<p align = "justify">O sistema será desenvolvido durante a disciplina de Desenho de Software, do curso de Engenharia de Software da Universidade de Brasília (Faculdade do Gama). </p>
+
 
 ## Equipe 
 
