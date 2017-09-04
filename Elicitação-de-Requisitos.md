@@ -9,6 +9,12 @@
 
 <p align = "justify">As Micro e Pequenas Empresas já são as principais geradoras de riqueza no comércio no Brasil (53,4% do PIB deste setor). No PIB da indústria, a participação das micro e pequenas (22,5%) já se aproxima das médias empresas (24,5%). E no setor de Serviços, mais de um terço da produção nacional (36,3%) têm origem nos pequenos negócios.
 
+### Infográfico
+
+
+![Infográfico](https://raw.githubusercontent.com/wiki/naiieandrade/2017.2-Desenho/imgs/infog.png)
+[Clique aqui para visualizar a imagem maior](https://raw.githubusercontent.com/wiki/naiieandrade/2017.2-Desenho/imgs/infog.png)
+
 ## Potencial cliente
 
 <p align = "justify">Como prestadores de serviços, os <b>Micro Empreendedores Invidividuais</b> (MEIs) e as Micro e Pequenas Empresas (MPEs) são os potenciais clientes, assim como o consumidor de tais serviços. 
@@ -105,11 +111,6 @@
 <p align = "justify"> <b>81%</b> do público utilizam serviços do gênero entre <i>1 a 3 vezes por mês</i>, logo escolheu-se o sistema <i>WEB</i>, já que se fosse um aplicativo Mobile raramente seria utilizado e, consequentemente, seria excluído. </p>
 
 ![Frequencia](https://raw.githubusercontent.com/wiki/naiieandrade/2017.2-Desenho/imgs/Frequencia.png)
-
-
-## Infográfico
-
-![Infográfico](https://raw.githubusercontent.com/wiki/naiieandrade/2017.2-Desenho/imgs/infog.png)
 
 ### Referências
 
