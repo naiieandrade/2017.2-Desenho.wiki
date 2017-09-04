@@ -107,6 +107,10 @@
 ![Frequencia](https://raw.githubusercontent.com/wiki/naiieandrade/2017.2-Desenho/imgs/Frequencia.png)
 
 
+## Infográfico
+
+![Infográfico](https://raw.githubusercontent.com/wiki/naiieandrade/2017.2-Desenho/imgs/infog.png)
+
 ### Referências
 
 <a href="https://m.sebrae.com.br/Sebrae/Portal%20Sebrae/Estudos%20e%20Pesquisas/Participacao%20das%20micro%20e%20pequenas%20empresas.pdf">Sebrae</a>
