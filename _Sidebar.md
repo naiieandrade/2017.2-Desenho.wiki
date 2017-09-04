@@ -11,6 +11,7 @@
     - [Elicitação de Requisitos](https://github.com/naiieandrade/2017.2-Desenho/wiki/Elicita%C3%A7%C3%A3o-de-Requisitos)
     - [Rastreabilidade de Requisitos](https://github.com/naiieandrade/2017.2-Desenho/wiki/Rastreabilidade-de-Requisitos)
     - [Planejamento da Release](https://github.com/naiieandrade/2017.2-Desenho/wiki/Planejamento-da-Release)
+      - [Backlog do Produto](https://github.com/naiieandrade/2017.2-Desenho/wiki/Backlog-do-Produto)
     - [Canvas](https://github.com/naiieandrade/2017.2-Desenho/wiki/Canvas)
   - *Why?*
     - [Documento de Visão](https://github.com/naiieandrade/2017.2-Desenho/wiki/Documento-de-Vis%C3%A3o)
