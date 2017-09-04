@@ -109,7 +109,7 @@
 
 ## Infográfico
 
-![Infográfico](https://raw.githubusercontent.com/wiki/naiieandrade/2017.2-Desenho/imgs/infog.png)
+![Infográfico]
 
 ### Referências
 
