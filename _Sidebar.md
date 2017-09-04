@@ -24,7 +24,7 @@
     - [Modelagem da Metodologia](https://github.com/naiieandrade/2017.2-Desenho/wiki/Modelagem-da-Metodologia)
     - [Gerenciamento de Riscos](https://github.com/naiieandrade/2017.2-Desenho/wiki/Gerenciamento-de-Riscos)
   - *How Much?*
-    - [Relatório de Custos](https://github.com/naiieandrade/2017.2-Desenho/wiki/Relat%C3%B3rio-de-Custos)
+    - [Relatório de Custos :moneybag: ](https://github.com/naiieandrade/2017.2-Desenho/wiki/Relat%C3%B3rio-de-Custos)
 
 * [Descrição Arquitetural](https://github.com/naiieandrade/2017.2-Desenho/wiki/Documento-de-Arquitetura)
   - [Diagrama de Casos de Uso](https://github.com/naiieandrade/2017.2-Desenho/wiki/Diagrama-De-Caso-de-Uso)
