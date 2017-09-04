@@ -177,3 +177,6 @@ F - Funcionalidade
 
 
 ## 5. Matriz de rastreabilidade
+
+![Modelagem](https://raw.githubusercontent.com/wiki/naiieandrade/2017.2-Desenho/imgs/RasteMod.png)
+[Clique aqui para visualizar a imagem maior](https://raw.githubusercontent.com/wiki/naiieandrade/2017.2-Desenho/imgs/RasteMod.png)
