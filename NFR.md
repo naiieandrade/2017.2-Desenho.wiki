@@ -5,7 +5,7 @@
 <li>Segurança;</li>
 <li>Interoperabilidade;</li>
 </ul>
-<p align=”Justify”>Os quais decompomos até identificarmos operacionalizações que nos viabilizassem alcançar nossos objetivos.
+<p align=”Justify”>Dos quais decompomos até identificarmos operacionalizações que nos viabilizassem alcançar nossos objetivos.
 Abaixo está ilustrado o modelo obtido.</p> 
 
 <a href="https://imgur.com/no9yMB2"><img src="https://i.imgur.com/no9yMB2.png" title="source: imgur.com" /></a>
