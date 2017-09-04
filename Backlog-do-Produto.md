@@ -14,9 +14,4 @@
 | <b><i>US12</i></b> | Eu, como dono, desejo manter uma agenda para melhorar administrar meus horários no estabelecimento. | 5 |
 | <b><i>US13</i></b> | Eu, como dono, desejo enviar uma notificação para o cliente confirmando e lembrando a data e o horário do agendamento do serviço para melhor organizar a agenda caso o cliente queira cancelar ou remarcar. | 5 | 
 | <b><i>US14</i></b> | Eu, como profissional, desejo manter uma agenda para melhorar meus horários no estabelecimento. | 5 |
-
-
-
-
-
-| <b><i>US07</i></b> | Eu, como cliente, desejo poder registrar os meus serviços preferidos nos estabelecimentos para agilizar uma futura prestação do serviço. | 8 |
+| <b><i>US15</i></b> | Eu, como cliente, desejo poder registrar os meus serviços preferidos nos estabelecimentos para agilizar uma futura prestação do serviço. | 3 |
