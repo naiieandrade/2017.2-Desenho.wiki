@@ -17,7 +17,7 @@
   - *Who?*
     - [Descrição](https://github.com/naiieandrade/2017.2-Desenho/wiki/Descri%C3%A7%C3%A3o)
   - *Where?*
-    - [Cronograma](https://github.com/naiieandrade/2017.2-Desenho/wiki/Cronograma)
+    - [Cronograma :calendar: ](https://github.com/naiieandrade/2017.2-Desenho/wiki/Cronograma)
   - *When?*
     - [Relatório de Qualidade](https://github.com/naiieandrade/2017.2-Desenho/wiki/Gerenciamento-de-Qualidade)
   - *How?*
