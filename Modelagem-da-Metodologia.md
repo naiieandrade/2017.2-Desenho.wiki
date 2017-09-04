@@ -1,6 +1,6 @@
 ## Modelagem da Metodologia
 
-![Modelagem](https://raw.githubusercontent.com/wiki/naiieandrade/2017.2-Desenho/imgs/Minuta.png)
+![Modelagem](https://raw.githubusercontent.com/wiki/naiieandrade/2017.2-Desenho/imgs/MinutaMod.png)
 [Clique aqui para visualizar a imagem maior](https://raw.githubusercontent.com/wiki/naiieandrade/2017.2-Desenho/imgs/MinutaMod.png)
 
 ### Subprocessos
