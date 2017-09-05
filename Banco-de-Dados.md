@@ -1,5 +1,16 @@
 # 1. MER (Modelo Entidade Relacionamento)
 
+
+<p align="justify"> O banco de dados está na versão 2.0, sendo mostrada a versão 1.0 a seguir e a versão 2.0 na sequência: </p>
+
+## 1.1 Versão Anterior do Banco de Dados (1.1)
+
+<img src="https://github.com/naiieandrade/2017.2-Desenho/wiki/imgs/banco1versao.jpeg">
+
+[Clique aqui para visualizar a imagem ampliada](https://raw.githubusercontent.com/wiki/naiieandrade/2017.2-Desenho/imgs/banco1versao.jpeg)
+
+## 1.2 Versão Atual do Banco de Dados (2.0)
+
 <img src="https://github.com/naiieandrade/2017.2-Desenho/wiki/imgs/desenhoConceitual.jpg">
 
 [Clique aqui para visualizar a imagem ampliada](https://raw.githubusercontent.com/wiki/naiieandrade/2017.2-Desenho/imgs/desenhoConceitual.jpg)

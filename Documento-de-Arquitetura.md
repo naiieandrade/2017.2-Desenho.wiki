@@ -102,15 +102,23 @@
 
 # 8. Visão dos Dados
 
-## 8.1 MER(Modelo Entidade Relacionamento)
+<p align="justify"> O banco de dados está na versão 2.0, sendo mostrada a versão 1.0 a seguir e a versão 2.0 na sequência: </p>
+
+## 8.1 Versão Anterior do Banco de Dados (1.1)
+
+<img src="https://github.com/naiieandrade/2017.2-Desenho/wiki/imgs/banco1versao.jpeg">
+
+[Clique aqui para visualizar a imagem ampliada](https://raw.githubusercontent.com/wiki/naiieandrade/2017.2-Desenho/imgs/banco1versao.jpeg)
+
+## 8.2 Versão Atual do Banco de Dados (2.0)
 
 <img src="https://github.com/naiieandrade/2017.2-Desenho/wiki/imgs/desenhoConceitual.jpg">
 
 [Clique aqui para visualizar a imagem ampliada](https://raw.githubusercontent.com/wiki/naiieandrade/2017.2-Desenho/imgs/desenhoConceitual.jpg)
 
-## 8.2 Dicionário de Dados - DD
+## 8.3 Dicionário de Dados - DD
 
-### 8.2.1 Entidade: Person
+### 8.3.1 Entidade: Person
 
 | <b>Atributo</b> |  <b>Domínio</b>  |   <b>Tamanho</b>  | <b>Formato</b> | <b>Descrição</b> |  
 |:---:|:---:|:---:|:---:|:---:|
@@ -120,14 +128,14 @@
 |birthDate|Texto|5|dd/mm| data de aniversário|
 |namePerson|Texto|26| | nome da pessoa |
 
-### 8.2.2 Entidade: Client
+### 8.3.2 Entidade: Client
 
 | <b>Atributo</b> |  <b>Domínio</b>  |   <b>Tamanho</b>  | <b>Formato</b> | <b>Descrição</b> |  
 |:---:|:---:|:---:|:---:|:---:|
 |emailClient|Texto|26|email@operadora.com| email para login no sistema |
 |passwordClient|Texto|10| | senha para login no sistema |
 
-### 8.2.3 Entidade: Employee
+### 8.3.3 Entidade: Employee
 
 | <b>Atributo</b> |  <b>Domínio</b>  |   <b>Tamanho</b>  | <b>Formato</b> | <b>Descrição</b> |  
 |:---:|:---:|:---:|:---:|:---:|
@@ -136,13 +144,13 @@
 |entryTime|Texto|5 |hh:mm |horário de entrada do funcionário no estabelecimento. |
 |exitTime|Texto|5|hh:mm| horário de saída do funcionário do estabelecimento. |
 
-### 8.2.4 Entidade: Owner
+### 8.3.4 Entidade: Owner
 
 | <b>Atributo</b> |  <b>Domínio</b>  |   <b>Tamanho</b>  | <b>Formato</b> | <b>Descrição</b> |  
 |:---:|:---:|:---:|:---:|:---:|
 |cnpj|Texto|18|xx.xxx.xxx/xxxx-xx| atributo de identificação do proprietário |
 
-### 8.2.5 Entidade: Establishment
+### 8.3.5 Entidade: Establishment
 
 | <b>Atributo</b> |  <b>Domínio</b>  |   <b>Tamanho</b>  | <b>Formato</b> | <b>Descrição</b> |  
 |:---:|:---:|:---:|:---:|:---:|
@@ -150,14 +158,14 @@
 |endingTime|Texto|5|hh:mm| horário de fechamento do estabelecimento. |
 |openingTime|Texto|5|hh:mm| horário de abertura do estabelecimento. |
 
-### 8.2.6 Entidade: Schedule
+### 8.3.6 Entidade: Schedule
 
 | <b>Atributo</b> |  <b>Domínio</b>  |   <b>Tamanho</b>  | <b>Formato</b> | <b>Descrição</b> |  
 |:---:|:---:|:---:|:---:|:---:|
 |hour|Texto|5|hh:mm| horário marcado. |
 |date|Texto|10|hh:mm| data que será realizado o serviço.|
 
-### 8.2.7 Entidade: Service
+### 8.3.7 Entidade: Service
 
 | <b>Atributo</b> |  <b>Domínio</b>  |   <b>Tamanho</b>  | <b>Formato</b> | <b>Descrição</b> |  
 |:---:|:---:|:---:|:---:|:---:|
