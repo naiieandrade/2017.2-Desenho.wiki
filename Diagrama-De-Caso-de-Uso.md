@@ -1,8 +1,10 @@
 # 1. Visão dos Casos de Uso
 
-<img src="https://github.com/naiieandrade/2017.2-Desenho/wiki/imgs/diagramaDeCasosDeUso.png">
+![Versão 2 Diagrama de caso de uso](<img src="https://github.com/naiieandrade/2017.2-Desenho/wiki/imgs/diagramaDeCasosDeUso.png">)
 
 [Clique aqui para visualizar a imagem ampliada](https://raw.githubusercontent.com/wiki/naiieandrade/2017.2-Desenho/imgs/diagramaDeCasosDeUso.png)
+
+![Versão 1 Diagrama de caso de uso](<a href="https://imgur.com/QW4cDHV"><img src="https://i.imgur.com/QW4cDHV.jpg" title="source: imgur.com" /></a>)
 
 ## 1.1 Atores dos Casos de Uso
 
