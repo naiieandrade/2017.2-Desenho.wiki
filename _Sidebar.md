@@ -36,5 +36,5 @@
 
 ***
 
-  - [x] Sprint 1    
+  - [x] [Sprint 1](https://github.com/naiieandrade/2017.2-Desenho/wiki/Sprint01)    
   - [ ] Sprint 2
