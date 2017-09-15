@@ -9,7 +9,7 @@ O ciclo PDCA é assim chamado devido ao nome em inglês de cada uma das etapas q
 * **P**: do verbo “Plan”, ou planejar.
 * **D**: do verbo “Do”, fazer ou executar.
 * **C**: do verbo “Check”, checar, analisar ou verificar.
-* **A**: do verbo “Action”, agir de forma a corrigir eventuais erros ou falhas
+* **A**: do verbo “Act”, agir de forma a corrigir eventuais erros ou falhas
 
 ### 1.1. Qualidade dos artefatos
 
