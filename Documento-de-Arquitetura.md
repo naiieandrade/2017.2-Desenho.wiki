@@ -40,25 +40,29 @@
 
 # 3. Representação da Arquitetura
 
-<p align="justify"> O projeto MINUTA utilizará a arquitetura MTV (model-template-view), que é o padrão utilizado na linguagem Python com o framework Django e que organiza o sistema em três partes distintas: modelo, template e view.</p>
+<p align="justify"> O projeto MINUTA utilizará a arquitetura MVC, que é o padrão utilizado na linguagem Ruby com o framework Rails e que organiza o sistema em três partes distintas: modelo(model), visão(view) e controladora(controller).</p>
 
-<p align="justify"> A camada de modelo é o lugar onde os dados são estruturados, consultados e validados. Ela se conecta diretamente com a camada de controle (view) pois a camada de controle que, através do input da camada de visão (template), irá definir quais dados serão consultados para que a camada de modelo faça conexão com a base de dados, e retorne sua resposta baseando-se nos dados analisados ou alterados. Um exemplo de classe da camada de modelo é a verificação de login, pois é uma ação requisitada por um ator que passa pela camada de visão, controle e, por fim, chega na camada de modelo para ser validada ou não.</p>
+<p align="justify"> A camada de modelo(model) é o lugar onde os dados são estruturados, consultados e validados. Ela se conecta diretamente com a camada de controle pois a camada de controle que, através do input da camada de visão, irá definir quais dados serão consultados para que a camada de modelo faça conexão com a base de dados, e retorne sua resposta baseando-se nos dados analisados ou alterados. Um exemplo de classe da camada de modelo é a verificação de login, pois é uma ação requisitada por um ator que passa pela camada de visão, controle e, por fim, chega na camada de modelo para ser validada ou não.</p>
 
-<p align="justify"> A camada de visão (template) é a responsável por todas as interações com o usuário e também fará contato com a camada de controle para definir quais informações serão mostradas para o usuário. As principais funções da camada de visão são mostrar a interface gráfica para os usuários e fazer a comunicação com a camada de controle. Um exemplo dessa camada é a interface do usuário na aplicação.</p>
+<p align="justify"> A camada de visão (view) é a responsável por todas as interações com o usuário e também fará contato com a camada de controle para definir quais informações serão mostradas para o usuário. As principais funções da camada de visão são mostrar a interface gráfica para os usuários e fazer a comunicação com a camada de controle. Um exemplo dessa camada é a interface do usuário na aplicação.</p>
 
-<p align="justify"> A camada de controle (view) é a camada que faz a ligação entre usuário e os dados, tendo vital importância dentro da arquitetura de nosso sistema. Os principais métodos que serão implementados estão na camada de controle. Para que essa camada execute os métodos ela recebe os comandos passados pelo usuário através da camada de visão e manipula os dados recebidos da camada de modelo.
+<p align="justify"> A camada controladora(controller) é a camada que faz a ligação entre usuário e os dados, tendo vital importância dentro da arquitetura de nosso sistema. Os principais métodos que serão implementados estão na camada de controle. Para que essa camada execute os métodos ela recebe os comandos passados pelo usuário através da camada de visão e manipula os dados recebidos da camada de modelo.
 </p>
 
-<p align="justify"> Esse modelo pode ser visto na figura abaixo.</p>
+<p align="justify"> Essa arquitetura pode ser vista na figura abaixo.</p>
 
-<img src="https://github.com/naiieandrade/2017.2-Desenho/wiki/imgs/mtv.png">
+<img src="https://github.com/naiieandrade/2017.2-Desenho/wiki/imgs/mvc.png">
 
 
-<p align="justify"> O MTV em Django segue o mesmo padrão da arquitetura MVC que outras linguagens utilizam, só se difere na questão de nomenclatura. A model tanto no MTV quanto no MVC mantém a relação entre os objetos e o banco de dados. A model é utilizada para trabalhar tanto com o banco de dados quanto com a view. O framework Django em sua versão <i>1.11.4</i>  disponibiliza uma biblioteca Models, que ajuda a se trabalhar com o banco de dados de maneira mais rápida. </p>
+<p align="justify"> O MVC em RoR segue o mesmo padrão da arquitetura MVC que outras linguagens utilizam, apesar de possuir outras funcionalidades. A model mantém a relação entre os objetos e o banco de dados e manipula validação associação, transação e muito mais. Esse subsistema é implementado na biblioteca ActiveRecord, que fornece uma interface de vinculação entre as tabelas em um banco de dados relacional e o código de programa em Ruby que manipula registros do Banco de dados. Por padrão o ActiveRecords usa algumas convenções para nomenclatura para descobrir como o mapeamento entre os modelos e tabelas do banco de dados devem ser criados, o Rails pluraliza os nomes das classes para encontrar as tabelas nos respectivos bancos de dados.</p>
 
-<p align="justify"> O template e a view do MTV e MVC respectivamente, possuem as mesmas funções de oferecer uma interface gráfica para o usuário além de ser a representação dos dados em formato específico, gerada a partir da controller.</p>
+<img src="https://github.com/naiieandrade/2017.2-Desenho/wiki/imgs/railsmvc.png">
 
-<p align="justify"> A Controller é utilizada para que seja possível realizar a conexão entre a tela onde o usuário consegue interagir com o software e os dados armazenados do programa, de modo que são realizadas ações relacionadas à manipulação desses dados do banco, como: listar, procurar, alterar, inserir ou deletar informações. Para realizar essas funções os views do Django recebem as requisições HTTP do browser direcionando para aos templates específicos, e, assim, executando os métodos solicitados. </p>
+<img src="https://github.com/naiieandrade/2017.2-Desenho/wiki/imgs/clip-image0045.jpg">
+
+<p align="justify"> View é a representação dos dados em formato específico, gerada a partir da controller, esse subsistema é implementado pela biblioteca ActionView, que é uma API do Rails.</p>
+
+<p align="justify"> A Controller é utilizada para que seja possível realizar a conexão entre a tela onde o usuário consegue interagir com o software e os dados armazenados do programa, de modo que são realizadas ações relacionadas à manipulação desses dados do banco, como: listar, procurar, alterar, inserir ou deletar informações. Para realizar essas funções os controladores do rails recebem as requisições HTTP do browser direcionando para as views específicas, e, assim, executando os métodos solicitados. </p>
 
 # 4. Metas e Restrições da Arquitetura
 
@@ -104,11 +108,11 @@
 
 # 7. Visão da Implementação
 
-<p align="justify"> No pacote <i>template</i> ficarão todos os arquivos referentes a parte visual do <i>software</i>, que são os arquivos <i>HTML</i> e <i>CSS</i>. Em <i>Python Django</i> a camada <i>template</i> é implementada na biblioteca <i>Models</i> que define modelos de apresentação para dados.</p>
+<p align="justify"> No pacote <i>View</i> ficarão todos os arquivos referentes a parte visual do <i>software</i>, que são os arquivos <i>HTML</i> e <i>CSS</i>. Em <i>Ruby on Rails</i> a camada <i>View</i> é implementada na biblioteca <i>ActionView</i> que define modelos de apresentação para dados.</p>
 
-<p align="justify"> O pacote Model mantém o relacionamento entre os objetos e o banco de dados, fazendo as validações necessárias ao sistema. Em Python Django a camada Model oferece uma interface de relacionamento entre as tabelas do banco de dados e o código do programa.</p>
+<p align="justify"> O pacote Model mantém o relacionamento entre os objetos e o banco de dados, fazendo as validações necessárias ao sistema. Em Ruby on Rails a camada Model é implementada pela biblioteca ActionRecord que oferece uma interface de relacionamento entre as tabelas do banco de dados e o código do programa..</p>
 
-<p align="justify"> O pacote view é responsável por fazer a integração entre o pacote template e model. </p>
+<p align="justify"> O pacote Controller é responsável por fazer a integração entre o pacote View e Model. Em RoR a camada Controller é representada pelo pacote ActionController que faz o controle de dados entre a ActionRecord e ActionView. </p>
 
 # 8. Visão dos Dados
 
