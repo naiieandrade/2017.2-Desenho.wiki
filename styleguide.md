@@ -1,4 +1,4 @@
-1. [Header](https://github.com/naiieandrade/2017.2-Desenho/wiki/Guidestyle#1-header)
+1. [Header](https://github.com/naiieandrade/2017.2-Desenho/wiki/styleguide#1-header)
 2. [Indentation and Spacing](https://github.com/naiieandrade/2017.2-Desenho/wiki/Guidestyle#2-indentation-and-spacing)
 3. [Syntax](https://github.com/naiieandrade/2017.2-Desenho/wiki/Guidestyle#3-syntax)
 4. [Naming](https://github.com/naiieandrade/2017.2-Desenho/wiki/Guidestyle#4-naming)
