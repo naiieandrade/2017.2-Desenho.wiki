@@ -38,6 +38,7 @@
 |idClient|Numérico| | | atributo de identificação do cliente|
 |emailClient|Texto|26|email@operadora.com| email para login no sistema |
 |passwordClient|Texto|10| | senha para login no sistema |
+|permission|Texto|15| | permissão para funcionário ou proprietário|
 
 ### 1.4.3 Entidade: Employee
 
@@ -49,13 +50,8 @@
 |entryTime|Texto|5 |hh:mm |horário de entrada do funcionário no estabelecimento. |
 |exitTime|Texto|5|hh:mm| horário de saída do funcionário do estabelecimento. |
 
-### 1.4.4 Entidade: Owner
 
-| <b>Atributo</b> |  <b>Domínio</b>  |   <b>Tamanho</b>  | <b>Formato</b> | <b>Descrição</b> |  
-|:---:|:---:|:---:|:---:|:---:|
-|cnpj|Texto|18|xx.xxx.xxx/xxxx-xx| atributo de identificação do proprietário |
-
-### 1.4.5 Entidade: Establishment
+### 1.4.4 Entidade: Establishment
 
 | <b>Atributo</b> |  <b>Domínio</b>  |   <b>Tamanho</b>  | <b>Formato</b> | <b>Descrição</b> |  
 |:---:|:---:|:---:|:---:|:---:|
@@ -63,14 +59,14 @@
 |endingTime|Texto|5|hh:mm| horário de fechamento do estabelecimento. |
 |openingTime|Texto|5|hh:mm| horário de abertura do estabelecimento. |
 
-### 1.4.6 Entidade: Schedule
+### 1.4.5 Entidade: Schedule
 
 | <b>Atributo</b> |  <b>Domínio</b>  |   <b>Tamanho</b>  | <b>Formato</b> | <b>Descrição</b> |  
 |:---:|:---:|:---:|:---:|:---:|
 |hour|Texto|5|hh:mm| horário marcado. |
 |date|Texto|10|hh:mm| data que será realizado o serviço.|
 
-### 1.4.7 Entidade: Service
+### 1.4.6 Entidade: Service
 
 | <b>Atributo</b> |  <b>Domínio</b>  |   <b>Tamanho</b>  | <b>Formato</b> | <b>Descrição</b> |  
 |:---:|:---:|:---:|:---:|:---:|
