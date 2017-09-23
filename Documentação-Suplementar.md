@@ -67,13 +67,12 @@ Os cenários e léxicos tratam-se de uma linguagem de denotação para explicar 
 |  :---: | :---: |
 | <b><i>Noção</i></b> | <ul><li>Ação realizada pelo cliente, quando este deseja marcar um horário disponível  por um determinado serviço dentro dos serviços disponíveis nos estabelecimentos.
 </li></ul>
-| <b><i>Impacto</i></b> | <ul><li> ... </li></ul>
+| <b><i>Impacto</i></b> | <ul><li> ...</li></ul>
 
 | | Manter Agendamentos | 
 |  :---: | :---: |
 | <b><i>Noção</i></b> | <ul><li>É um ato de registrar, alterar, excluir ou visualizar agendamentos de serviços.</li></ul>
 | <b><i>Impacto</i></b> | <ul><li>Permite aos atores manter um controle dos seus agendamentos.
-</li><li> Necessita de serviços previamente registrados no sistema.
-</li></ul>
+</li><li> Necessita de serviços previamente registrados no sistema.</li></ul>
 
 
