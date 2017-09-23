@@ -37,8 +37,7 @@
 * [Evironment Configuration](https://github.com/naiieandrade/2017.2-Desenho/wiki/Environment-configuration)   
 * [Styleguide](https://github.com/naiieandrade/2017.2-Desenho/wiki/styleguide)
 
-* [Documentação Suplementar](https://github.com/naiieandrade/2017.2-Desenho/wiki/Documenta%C3%A7%C3%A3o-Suplementar)
-  - [Cenários e Léxicos](#)
+* [Cenários e Léxicos](https://github.com/naiieandrade/2017.2-Desenho/wiki/Cen%C3%A1rios-e-L%C3%A9xicos)
 ***
   - [x] [Sprint 1](https://github.com/naiieandrade/2017.2-Desenho/wiki/Sprint01)    
   - [ ] Sprint 2
