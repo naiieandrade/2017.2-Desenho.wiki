@@ -79,4 +79,18 @@ Os cenários e léxicos tratam-se de uma linguagem de denotação para explicar 
 | <b><i>Noção</i></b> | <ul><li>Ação realizada pelo cliente, quando este deseja classificar um estabelecimento em relação aos serviços prestados por ele.</li></ul>
 | <b><i>Impacto</i></b> | <ul><li>Estabelecimentos bem avaliados contribuem na escolha dos clientes por serviços.</li></ul>
 
+| | Consultar Disponibilidade do Serviço | 
+|  :---: | :---: |
+| <b><i>Noção</i></b> | <ul><li>Ação realizada pelo cliente, quando este deseja verificar se o serviço desejado está disponível ou não no estabelecimento em que o mesmo escolheu.</li></ul>
+| <b><i>Impacto</i></b> | <ul><li>Retorna ao cliente um feedback em relação aos serviços disponíveis nos estabelecimento</li></ul>
+
+| | Consultar Avaliação do Serviço | 
+|  :---: | :---: |
+| <b><i>Noção</i></b> | <ul><li>Ação realizada pelo cliente, quando este deseja visualizar a avaliação dele e de outros clientes em relação aos serviços prestados pelo estabelecimento.</li></ul>
+| <b><i>Impacto</i></b> | <ul><li>Avaliações de outros clientes influenciam na escolha de um estabelecimento</li></ul>
+
+| | Manter Estabelecimento | 
+|  :---: | :---: |
+| <b><i>Noção</i></b> | <ul><li>Ação realizada pelo proprietário, quando este deseja registrar, alterar, excluir ou visualizar o estabelecimento no sistema.</li></ul>
+| <b><i>Impacto</i></b> | <ul><li>A existência de um estabelecimento impacta na disponibilização de serviços e na interação entre cliente e prestadores de serviço.</li></ul>
 
