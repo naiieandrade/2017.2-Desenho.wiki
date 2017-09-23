@@ -22,8 +22,8 @@ Os cenários e léxicos tratam-se de uma linguagem de denotação para explicar 
 
 | | Estabelecimento | 
 |  :---: | :---: |
-| <b><i>Noção</i></b> | <ul><li>Vocês não são o que eu pedi, são frouxos e sem jeito algum, vou mudar, melhor, um por um.</li></ul>
-| <b><i>Impacto</i></b> | <ul><li>Tolos e sem jeito algum.</li></ul>
+| <b><i>Noção</i></b> | <ul><li>É uma organização composta por proprietário, funcionários, serviços e agendamentos.</li></ul>
+| <b><i>Impacto</i></b> | <ul><li>A existência de um estabelecimento cria uma lógica organizacional para a interação entre os atores</li></ul>
 
 | | Manter Pessoa | 
 |  :---: | :---: |
