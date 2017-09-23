@@ -27,7 +27,7 @@ Os cenários e léxicos tratam-se de uma linguagem de denotação para explicar 
 
 | | Manter Pessoa | 
 |  :---: | :---: |
-| <b><i>Noção</i></b> | <ul><li>É o ato de registrar, alterar, excluir e pesquisar que os atores presentes no sistema podem realizar.</li></ul>
+| <b><i>Noção</i></b> | <ul><li>É o ato de registrar, alterar e excluir os atores presentes no sistema.</li></ul>
 | <b><i>Impacto</i></b> | <ul><li>Atinge diretamente os atores: Clientes,Proprietários e Funcionários.</li></ul>
 
 | | Realizar Login | 
