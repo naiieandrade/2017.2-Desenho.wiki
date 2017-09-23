@@ -58,13 +58,14 @@ Os cenários e léxicos tratam-se de uma linguagem de denotação para explicar 
 | <b><i>Impacto</i></b> | <ul><li>Feedback para as duas partes em relação ao serviço agendado.</li></ul>
 | <b><i>Precondição</i></b> | <ul><li>Um agendamento prévio deve ser realizado.</li></ul>
 
-| | Cliente | 
+| | Buscar Serviços | 
 |  :---: | :---: |
-| <b><i>Noção</i></b> | <ul><li>Ator que interage diretamente com o sistema na forma de consumidor, que  consome dos serviços prestados dentro pelos os estabelecimentos dentro do sistema.</li></ul>
-| <b><i>Impacto</i></b> | <ul><li>O cliente pode se cadastrar no sistema, além de poder alterar e até se excluir do sistema.</li><li> Responsável pelo consumo dos serviços prestados pelo estabelecimento.</li></ul>
+| <b><i>Noção</i></b> | <ul><li>Ação realizada pelo cliente, quando este deseja procurar os serviços disponibilizados nos estabelecimentos.</li></ul>
+| <b><i>Impacto</i></b> | <ul><li>Facilita a filtragem de estabelecimentos que fornecem os serviços desejados pelo cliente.</li></ul>
 
-| | Cliente | 
+| | Agendar Serviços | 
 |  :---: | :---: |
-| <b><i>Noção</i></b> | <ul><li>Ator que interage diretamente com o sistema na forma de consumidor, que  consome dos serviços prestados dentro pelos os estabelecimentos dentro do sistema.</li></ul>
-| <b><i>Impacto</i></b> | <ul><li>O cliente pode se cadastrar no sistema, além de poder alterar e até se excluir do sistema.</li><li> Responsável pelo consumo dos serviços prestados pelo estabelecimento.</li></ul>
+| <b><i>Noção</i></b> | <ul><li>Ação realizada pelo cliente, quando este deseja marcar um horário disponível  por um determinado serviço dentro dos serviços disponíveis nos estabelecimentos.
+</li></ul>
+| <b><i>Impacto</i></b> | <ul><li></li></ul>
 
