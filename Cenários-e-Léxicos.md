@@ -1,0 +1,70 @@
+# 1. Introdução
+Os cenários e léxicos tratam-se de uma linguagem de denotação para explicar termos de uma forma mais elegante, sobre os termos mais técnicos do sistema.
+
+## 2. Cenários e Léxicos
+
+### 2.1 Léxicos
+
+| | Cliente | 
+|  :---: | :---: |
+| <b><i>Noção</i></b> | <ul><li>Ator que interage diretamente com o sistema na forma de consumidor, que  consome dos serviços prestados dentro pelos os estabelecimentos dentro do sistema.</li></ul>
+| <b><i>Impacto</i></b> | <ul><li>O cliente pode se cadastrar no sistema, além de poder alterar e até se excluir do sistema.</li><li> Responsável pelo consumo dos serviços prestados pelo estabelecimento.</li></ul>
+
+| | Proprietário | 
+|  :---: | :---: |
+| <b><i>Noção</i></b> | <ul><li>Ator que interage diretamente com o sistema na forma de fornecedor, que disponibiliza serviços de seu estabelecimento pelo sistema.</li><li>Cria o estabelecimento e disponibiliza seus serviços para que os clientes possam marcar a realização de um serviço.</li></ul>
+| <b><i>Impacto</i></b> | <ul><li>O proprietário pode se cadastrar no sistema, além de poder alterar e até se excluir do sistema.</li><li>Responsável por disponibilizar os serviços prestados pelo estabelecimento.</li></ul>
+
+| | Funcionário | 
+|  :---: | :---: |
+| <b><i>Noção</i></b> | <ul><li>Ator que interage diretamente com o sistema na forma de fornecedor, que presta os serviços disponibilizados no estabelecimento pelo proprietário.</li></ul>
+| <b><i>Impacto</i></b> | <ul><li>O funcionário pode se cadastrar no sistema, além de poder alterar e até se excluir do sistema.</li><li>Responsável por prestar os serviços disponibilizados pelo estabelecimento.</li></ul>
+
+| | Estabelecimento | 
+|  :---: | :---: |
+| <b><i>Noção</i></b> | <ul><li>Vocês não são o que eu pedi, são frouxos e sem jeito algum, vou mudar, melhor, um por um.</li></ul>
+| <b><i>Impacto</i></b> | <ul><li>Tolos e sem jeito algum.</li></ul>
+
+| | Manter Pessoa | 
+|  :---: | :---: |
+| <b><i>Noção</i></b> | <ul><li>É o ato de registrar, alterar e excluir os atores presentes no sistema.</li></ul>
+| <b><i>Impacto</i></b> | <ul><li>Atinge diretamente os atores: Clientes,Proprietários e Funcionários.</li></ul>
+
+| | Realizar Login | 
+|  :---: | :---: |
+| <b><i>Noção</i></b> | <ul><li>Tarefa realizada por clientes,funcionários e proprietários, para acessar o sistema usufruir dos recursos internos.</li></ul>
+| <b><i>Impacto</i></b> | <ul><li> </li></ul>
+| <b><i>Precondição</i></b> | <ul><li>Os atores (clientes, funcionários e proprietários) devem estar previamente cadastrados no sistema antes de tentarem realizar o login.</li></ul>
+
+| | Ler Notificações | 
+|  :---: | :---: |
+| <b><i>Noção</i></b> | <ul><li>Tarefa realizada pelo cliente, quando este deseja ler as notificações que o sistema o manda sobre os serviços previamente marcados nos estabelecimentos.</li></ul>
+| <b><i>Impacto</i></b> | <ul><li>O cliente pode se cadastrar no sistema, além de poder alterar e até se excluir do sistema.</li><li> Responsável pelo consumo dos serviços prestados pelo estabelecimento.</li></ul>
+| <b><i>Precondição</i></b> | <ul><li>O cliente deve estar previamente cadastrado e ter realizado login.</li></ul>
+
+| | Comunicar Cliente | 
+|  :---: | :---: |
+| <b><i>Noção</i></b> | <ul><li>Ação realizada pelo sistema, quando este confirma o horário ou retira de seus serviço, previamente marcados nos estabelecimentos.</li></ul>
+| <b><i>Impacto</i></b> | <ul><li>Fornece um feedback ao cliente em relação a confirmação do seu agendamento.</li></ul>
+
+| | Realocar Agendamentos | 
+|  :---: | :---: |
+| <b><i>Noção</i></b> | <ul><li>Ação realizada pelo cliente, quando este deseja remarcar um horário que estava previamente agendado.</li></ul>
+| <b><i>Impacto</i></b> | <ul><li>Ao realocar agendamento, o cliente necessita aguardar uma nova notificação para ter seu horário confirmado.</li></ul>
+
+| | Confirmar Agendamento | 
+|  :---: | :---: |
+| <b><i>Noção</i></b> | <ul><li>Ação realizada em conjunto entre o cliente e o sistema.</li><li>O sistema envia uma notificação para o cliente sobre os serviços previamente marcados, e o cliente reafirma que comparecerá na data marcada.</li></ul>
+| <b><i>Impacto</i></b> | <ul><li>Feedback para as duas partes em relação ao serviço agendado.</li></ul>
+| <b><i>Precondição</i></b> | <ul><li>Um agendamento prévio deve ser realizado.</li></ul>
+
+| | Cliente | 
+|  :---: | :---: |
+| <b><i>Noção</i></b> | <ul><li>Ator que interage diretamente com o sistema na forma de consumidor, que  consome dos serviços prestados dentro pelos os estabelecimentos dentro do sistema.</li></ul>
+| <b><i>Impacto</i></b> | <ul><li>O cliente pode se cadastrar no sistema, além de poder alterar e até se excluir do sistema.</li><li> Responsável pelo consumo dos serviços prestados pelo estabelecimento.</li></ul>
+
+| | Cliente | 
+|  :---: | :---: |
+| <b><i>Noção</i></b> | <ul><li>Ator que interage diretamente com o sistema na forma de consumidor, que  consome dos serviços prestados dentro pelos os estabelecimentos dentro do sistema.</li></ul>
+| <b><i>Impacto</i></b> | <ul><li>O cliente pode se cadastrar no sistema, além de poder alterar e até se excluir do sistema.</li><li> Responsável pelo consumo dos serviços prestados pelo estabelecimento.</li></ul>
+
