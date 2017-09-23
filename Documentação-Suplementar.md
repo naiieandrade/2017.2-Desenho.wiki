@@ -33,7 +33,7 @@ Os cenários e léxicos tratam-se de uma linguagem de denotação para explicar 
 | | Realizar Login | 
 |  :---: | :---: |
 | <b><i>Noção</i></b> | <ul><li>Tarefa realizada por clientes,funcionários e proprietários, para acessar o sistema usufruir dos recursos internos.</li></ul>
-| <b><i>Impacto</i></b> | <ul><li> </li></ul>
+| <b><i>Impacto</i></b> | <ul><li>Transmite confiabilidade aos atores em relação ao controle de acesso aos dados.</li></ul>
 | <b><i>Precondição</i></b> | <ul><li>Os atores (clientes, funcionários e proprietários) devem estar previamente cadastrados no sistema antes de tentarem realizar o login.</li></ul>
 
 | | Ler Notificações | 
@@ -67,7 +67,7 @@ Os cenários e léxicos tratam-se de uma linguagem de denotação para explicar 
 |  :---: | :---: |
 | <b><i>Noção</i></b> | <ul><li>Ação realizada pelo cliente, quando este deseja marcar um horário disponível  por um determinado serviço dentro dos serviços disponíveis nos estabelecimentos.
 </li></ul>
-| <b><i>Impacto</i></b> | <ul><li>...</li></ul>
+| <b><i>Impacto</i></b> | <ul><li>Facilita ao cliente o acesso aos horários disponíveis e a marcação do serviço</li></ul>
 
 | | Manter Agendamentos | 
 |  :---: | :---: |
