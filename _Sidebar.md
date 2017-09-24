@@ -33,7 +33,7 @@
   - [Diagrama de Sequência](https://github.com/naiieandrade/2017.2-Desenho/wiki/Diagrama-de-Sequ%C3%AAncia)
   - [Modelagem de Banco e Dicionário de Dados de Banco de Dados 💩](https://github.com/naiieandrade/2017.2-Desenho/wiki/Banco-de-Dados)
   - [NFR :cloud: ](https://github.com/naiieandrade/2017.2-Desenho/wiki/NFR)     
-  - [I* ⭐️ ]()
+  - [I* :star:  ](https://github.com/naiieandrade/2017.2-Desenho/wiki/iStar)
 
 * [Evironment Configuration](https://github.com/naiieandrade/2017.2-Desenho/wiki/Environment-configuration)   
 * [Styleguide](https://github.com/naiieandrade/2017.2-Desenho/wiki/styleguide)    
