@@ -1,9 +1,9 @@
 # 1. Introdução
 Os cenários e léxicos tratam-se de uma linguagem de denotação para explicar termos de uma forma mais elegante, sobre os termos mais técnicos do sistema.
 
-## 2. Cenários e Léxicos
+# 2. Cenários e Léxicos
 
-### 2.1 Léxicos
+## 2.1 Léxicos
 
 | | Cliente | 
 |  :---: | :---: |
@@ -93,3 +93,16 @@ Os cenários e léxicos tratam-se de uma linguagem de denotação para explicar 
 | <b><i>Noção</i></b> | <ul><li>Ação realizada pelo proprietário, quando este deseja registrar, alterar, excluir ou visualizar o estabelecimento no sistema.</li></ul>
 | <b><i>Impacto</i></b> | <ul><li>A existência de um estabelecimento impacta na disponibilização de serviços e na interação entre cliente e prestadores de serviço.</li></ul>
 
+## 2.2 Cenários
+
+### 2.2.1 Cenário 01 
+
+| | a | 
+|  :---: | :---: |
+| <b>Título</b> |  |
+| <b>Objetivo</b> |  |
+| <b>Contexto</b> |  |
+| <b>Atores</b> |  |
+| <b>Recursos</b> |  |
+| <b>Exceção</b> |  |
+| <b>Episódios</b> |  |
