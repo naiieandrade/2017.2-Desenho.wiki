@@ -32,12 +32,14 @@
   - [Diagrama de Classes](https://github.com/naiieandrade/2017.2-Desenho/wiki/Diagrama-De-Classe)    
   - [Diagrama de Sequência](https://github.com/naiieandrade/2017.2-Desenho/wiki/Diagrama-de-Sequ%C3%AAncia)
   - [Modelagem de Banco e Dicionário de Dados de Banco de Dados 💩](https://github.com/naiieandrade/2017.2-Desenho/wiki/Banco-de-Dados)
-  - [NFR :cloud: ](https://github.com/naiieandrade/2017.2-Desenho/wiki/NFR) 
+  - [NFR :cloud: ](https://github.com/naiieandrade/2017.2-Desenho/wiki/NFR)     
+  - [I* ⭐️ ]()
 
 * [Evironment Configuration](https://github.com/naiieandrade/2017.2-Desenho/wiki/Environment-configuration)   
-* [Styleguide](https://github.com/naiieandrade/2017.2-Desenho/wiki/styleguide)
-
+* [Styleguide](https://github.com/naiieandrade/2017.2-Desenho/wiki/styleguide)    
+* [Rich Picture](https://github.com/naiieandrade/2017.2-Desenho/wiki/Rich-Picture)
 * [Cenários e Léxicos](https://github.com/naiieandrade/2017.2-Desenho/wiki/Cen%C3%A1rios-e-L%C3%A9xicos)
+
 ***
   - [x] [Sprint 1](https://github.com/naiieandrade/2017.2-Desenho/wiki/Sprint01)    
   - [ ] Sprint 2
