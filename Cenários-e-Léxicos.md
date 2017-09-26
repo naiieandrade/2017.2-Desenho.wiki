@@ -116,8 +116,7 @@ Os cenários e léxicos tratam-se de uma linguagem de denotação para explicar 
 | <b>Atores</b> | Cliente |
 | <b>Recursos</b> | <ul><li> Acesso à internet </li></ul>|
 | <b>Exceção</b> |  |
-| <b>Episódios</b> | <ul><li> O cliente acessa a área de notificações </li></ul>
-<ul><li> Ao clicar em uma notificação, o usuário poderá ver todas as informaçoes sobre alguma alteração de agendamento </li></ul> |
+| <b>Episódios</b> | <ul><li> O cliente acessa a área de notificações </li></ul> <ul><li> Ao clicar em uma notificação, o usuário poderá ver todas as informaçoes sobre alguma alteração de agendamento </li></ul> |
 
 ### 2.2.3 Cenário 03 
 | | **Comunicar Cliente** |
@@ -127,6 +126,5 @@ Os cenários e léxicos tratam-se de uma linguagem de denotação para explicar 
 | <b>Atores</b> | Funcionário, Proprietário, Cliente |
 | <b>Recursos</b> | <ul><li> Acesso à internet </li></ul>|
 | <b>Exceção</b> |  |
-| <b>Episódios</b> | <ul><li> Após uma atualização de agendamento, o funcionário ou proprietário devem escrever uma mensagem com as informações sobre a atualização </li></ul>
-<ul><li> O funcionário ou proprietário devem confirmar ou rejeitar agendamentos realizados por clientes, após isso o cliente será comunicado com o resultado</li></ul> |
+| <b>Episódios</b> | <ul><li> Após uma atualização de agendamento, o funcionário ou proprietário devem escrever uma mensagem com as informações sobre a atualização </li></ul> <ul><li> O funcionário ou proprietário devem confirmar ou rejeitar agendamentos realizados por clientes, após isso o cliente será comunicado com o resultado</li></ul> |
 
