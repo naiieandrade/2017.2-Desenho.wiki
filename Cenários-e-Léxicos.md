@@ -97,12 +97,36 @@ Os cenários e léxicos tratam-se de uma linguagem de denotação para explicar 
 
 ### 2.2.1 Cenário 01 
 
-| | a | 
+| | **Realizar Login** |
 |  :---: | :---: |
-| <b>Título</b> |  |
-| <b>Objetivo</b> |  |
-| <b>Contexto</b> |  |
-| <b>Atores</b> |  |
-| <b>Recursos</b> |  |
+| <b>Objetivo</b> | Efetuar cadastro |
+| <b>Contexto</b> | O usuário, via web, irá tentar se cadastrar na aplicação |
+| <b>Atores</b> | Cliente, Proprietário, Funcionário |
+| <b>Recursos</b> | <ul><li> Acesso à internet </li></ul>|
+| <b>Episódios</b> | <ul><li> O usuário preencherá os campos necessários </li></ul>
+<ul><li> O sistema pode retornar erro, caso não esteja conectado à internet </li></ul>
+<ul><li> O sistema informará o usuário caso algum dado seja inválido </li></ul> 
+<ul><li> O cadastro será finalizado e salvo no banco de dados </li></ul> |
+
+### 2.2.2 Cenário 02 
+| | **Ler Notificações** |
+|  :---: | :---: |
+| <b>Objetivo</b> | O Cliente deve ler suas possíveis notificações |
+| <b>Contexto</b> | Caso haja alguma alteração em algum agendamento o cliente deve ser notificado |
+| <b>Atores</b> | Cliente |
+| <b>Recursos</b> | <ul><li> Acesso à internet </li></ul>|
 | <b>Exceção</b> |  |
-| <b>Episódios</b> |  |
+| <b>Episódios</b> | <ul><li> O cliente acessa a área de notificações </li></ul>
+<ul><li> Ao clicar em uma notificação, o usuário poderá ver todas as informaçoes sobre alguma alteração de agendamento </li></ul> |
+
+### 2.2.3 Cenário 03 
+| | **Comunicar Cliente** |
+|  :---: | :---: |
+| <b>Objetivo</b> | O Cliente deve ser comunicado sobre alterações |
+| <b>Contexto</b> | Caso haja alguma alteração em algum agendamento o cliente deve ser notificado |
+| <b>Atores</b> | Funcionário, Proprietário, Cliente |
+| <b>Recursos</b> | <ul><li> Acesso à internet </li></ul>|
+| <b>Exceção</b> |  |
+| <b>Episódios</b> | <ul><li> Após uma atualização de agendamento, o funcionário ou proprietário devem escrever uma mensagem com as informações sobre a atualização </li></ul>
+<ul><li> O funcionário ou proprietário devem confirmar ou rejeitar agendamentos realizados por clientes, após isso o cliente será comunicado com o resultado</li></ul> |
+
