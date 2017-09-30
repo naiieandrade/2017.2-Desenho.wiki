@@ -7,7 +7,7 @@
 Risco|Afeta|Descrição
 -----|-----|---------
 Número alto de integrantes|Projeto|Dificuldade em gerenciar o grande número de integrantes da equipe.|
-Ausência de domínio da tecnologia por parte da equipe|Projeto e produto|Falta de domínio de parte da equipe com a tecnologia escolhida (Python Django).|
+Ausência de domínio da tecnologia por parte da equipe|Projeto e produto|Falta de domínio de parte da equipe com a tecnologia escolhida (Ruby on Rails).|
 Membros cursando outras disciplinas|Projeto|Integrantes também tem que dedicar grande parte do seu tempo a realizar atividades de outras disciplinas.|
 Espaço de tempo curto para desenvolvimento|Projeto e produto|O tempo disponível para a finalização do produto até a data de entrega é bastante limitado.|
 |Tamanho de software subestimado|Produto|O tempo de desenvolvimento da solução proposta pode estar sendo subestimado pelos integrantes.|
@@ -28,7 +28,7 @@ Espaço de tempo curto para desenvolvimento|Projeto e produto|O tempo disponíve
 
 Tipo de risco|Possíveis riscos
 ------------|----------------
-Tecnologia|(1) Falta de domínio de parte dos membros com a tecnologia escolhida (Python Django).|
+Tecnologia|(1) Falta de domínio de parte dos membros com a tecnologia escolhida (Ruby on Rails).|
 Pessoas|(2) Integrantes também tem que dedicar parte do seu tempo a realizar atividades de outras disciplinas.|
 Organizacional|(3) Dificuldade em gerenciar o grande número de integrantes da equipe. <br/>(4) O tempo disponível até a entrega do produto é bastante limitado.|
 Estimativa|(5) O tempo de desenvolvimento do software pode estar sendo subestimado pelos integrantes.<br/> (6) Devido a ausência de domínio da tecnologia por parte da equipe, a noção da complexidade do software a ser desenvolvido é vaga.|
@@ -41,7 +41,7 @@ Estimativa|(5) O tempo de desenvolvimento do software pode estar sendo subestima
 
 Risco|Probabilidade|Efeito|
 -----|-------------|------
-(1)Falta de domínio da equipe com a tecnologia escolhida (Python Django).|Alta|Catastrófico|
+(1)Falta de domínio da equipe com a tecnologia escolhida (Ruby on Rails).|Alta|Catastrófico|
 (6)Devido a ausência de domínio da tecnologia por parte da equipe, a noção da complexidade do software a ser desenvolvido é vaga.|Moderada|Catastrófico|
 (3)Dificuldade em gerenciar o grande número de integrantes da equipe.|Alta|Grave|
 (4)O tempo disponível até a entrega do produto é bastante limitado.|Alta|Grave|
