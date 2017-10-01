@@ -26,38 +26,37 @@
 
 | <b>Atributo</b> |  <b>Domínio</b>  |   <b>Tamanho</b>  | <b>Formato</b> | <b>Descrição</b> |  
 |:---:|:---:|:---:|:---:|:---:|
-|phonePerson|Texto|14|(xx) 9xxxx-xxxx| número de telefone da pessoa|
+|phone_person|Texto|14|(xx) 9xxxx-xxxx| número de telefone da pessoa|
 |cpf|Texto|14|xxx.xxx.xxx-xx|cpf da pessoa|
-|birthDate|Texto|5|dd/mm| data de aniversário|
-|namePerson|Texto|26| | nome da pessoa |
+|sexo|Texto|||masculino ou feminino |
+|name_person|Texto|26| | nome da pessoa |
 
 ### 1.4.2 Entidade: Client
 
 | <b>Atributo</b> |  <b>Domínio</b>  |   <b>Tamanho</b>  | <b>Formato</b> | <b>Descrição</b> |  
 |:---:|:---:|:---:|:---:|:---:|
-|idClient|Numérico| | | atributo de identificação do cliente|
-|emailClient|Texto|26|email@operadora.com| email para login no sistema |
-|passwordClient|Texto|10| | senha para login no sistema |
+|id_user|Numérico| | | atributo de identificação do cliente|
+|email_client|Texto|26|email@operadora.com| email para login no sistema |
+|password_client|Texto|10| | senha para login no sistema |
 
 
 ### 1.4.3 Entidade: Employee
 
 | <b>Atributo</b> |  <b>Domínio</b>  |   <b>Tamanho</b>  | <b>Formato</b> | <b>Descrição</b> |  
 |:---:|:---:|:---:|:---:|:---:|
-|idEmployee|Numérico| | | atributo de identificação da pessoa|
-|emailEmployee|Texto|26|email@operadora.com | email para login no sistema |
-|passwordEmployee|Texto|10| | senha para login no sistema|
-|entryTime|Texto|5 |hh:mm |horário de entrada do funcionário no estabelecimento. |
-|exitTime|Texto|5|hh:mm| horário de saída do funcionário do estabelecimento. |
+|id_user|Numérico| | | atributo de identificação da pessoa|
+|email_employee|Texto|26|email@operadora.com | email para login no sistema |
+|password_employee|Texto|10| | senha para login no sistema|
+|exit_time|Texto|5|hh:mm| horário de saída do funcionário do estabelecimento. |
 
 
 ### 1.4.4 Entidade: Establishment
 
 | <b>Atributo</b> |  <b>Domínio</b>  |   <b>Tamanho</b>  | <b>Formato</b> | <b>Descrição</b> |  
 |:---:|:---:|:---:|:---:|:---:|
-|nameEstablishment||Texto|26| | nome do estabelecimento |
-|endingTime|Texto|5|hh:mm| horário de fechamento do estabelecimento. |
-|openingTime|Texto|5|hh:mm| horário de abertura do estabelecimento. |
+|name_establishment||Texto|26| | nome do estabelecimento |
+|ending_time|Texto|5|hh:mm| horário de fechamento do estabelecimento. |
+|opening_time|Texto|5|hh:mm| horário de abertura do estabelecimento. |
 
 ### 1.4.5 Entidade: Schedule
 
@@ -71,3 +70,9 @@
 | <b>Atributo</b> |  <b>Domínio</b>  |   <b>Tamanho</b>  | <b>Formato</b> | <b>Descrição</b> |  
 |:---:|:---:|:---:|:---:|:---:|
 |status|Texto|15 | | status do serviço, se ele está disponível ou não.|
+
+### 1.4.7 Entidade: Employee Points
+
+| <b>Atributo</b> |  <b>Domínio</b>  |   <b>Tamanho</b>  | <b>Formato</b> | <b>Descrição</b> |  
+|:---:|:---:|:---:|:---:|:---:|
+|entry_time|Texto|5 |hh:mm |horário de entrada do funcionário no estabelecimento. |
