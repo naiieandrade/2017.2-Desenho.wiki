@@ -47,7 +47,6 @@
 |id_user|Numérico| | | atributo de identificação da pessoa|
 |email_employee|Texto|26|email@operadora.com | email para login no sistema |
 |password_employee|Texto|10| | senha para login no sistema|
-|exit_time|Texto|5|hh:mm| horário de saída do funcionário do estabelecimento. |
 
 
 ### 1.4.4 Entidade: Establishment
@@ -76,3 +75,4 @@
 | <b>Atributo</b> |  <b>Domínio</b>  |   <b>Tamanho</b>  | <b>Formato</b> | <b>Descrição</b> |  
 |:---:|:---:|:---:|:---:|:---:|
 |entry_time|Texto|5 |hh:mm |horário de entrada do funcionário no estabelecimento. |
+|exit_time|Texto|5|hh:mm| horário de saída do funcionário do estabelecimento. |
