@@ -38,7 +38,7 @@
 |idClient|Numérico| | | atributo de identificação do cliente|
 |emailClient|Texto|26|email@operadora.com| email para login no sistema |
 |passwordClient|Texto|10| | senha para login no sistema |
-|permission|Texto|15| | permissão para funcionário ou proprietário|
+
 
 ### 1.4.3 Entidade: Employee
 
