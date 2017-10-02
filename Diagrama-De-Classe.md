@@ -10,6 +10,6 @@
 
 ## 1.2 Versão Atual do Diagrama de Classe (2.0)
 
-<img src="https://github.com/naiieandrade/2017.2-Desenho/wiki/imgs/diagramaDeClasse.png">
+<img src="https://github.com/naiieandrade/2017.2-Desenho/wiki/imgs/diagramaDeClasse.jpg">
 
 [Clique aqui para visualizar a imagem ampliada](https://raw.githubusercontent.com/wiki/naiieandrade/2017.2-Desenho/imgs/diagramaDeClasse.jpg)
