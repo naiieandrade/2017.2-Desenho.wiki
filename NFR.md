@@ -8,4 +8,11 @@
 <p align=”Justify”>Dos quais decompomos até identificarmos operacionalizações que nos viabilizassem alcançar nossos objetivos.
 Abaixo está ilustrado o modelo obtido.</p> 
 
+#### Versão 2
+![Infográfico](https://raw.githubusercontent.com/wiki/naiieandrade/2017.2-Desenho/imgs/NFR.png)
+[Clique aqui para visualizar a imagem maior](https://raw.githubusercontent.com/wiki/naiieandrade/2017.2-Desenho/imgs/NFR.png)
+
+---
+
+#### Versão 1
 <a href="https://imgur.com/LXijDKP"><img src="https://i.imgur.com/LXijDKP.png" title="source: imgur.com" /></a>

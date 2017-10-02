@@ -44,13 +44,13 @@ Os cenários e léxicos tratam-se de uma linguagem de denotação para explicar 
 
 | | Comunicar Cliente | 
 |  :---: | :---: |
-| <b><i>Noção</i></b> | <ul><li>Ação realizada pelo sistema, quando este confirma o horário ou retira de seus serviço, previamente marcados nos estabelecimentos.</li></ul>
+| <b><i>Noção</i></b> | <ul><li>Ação realizada pelo sistema, quando este confirma o horário ou a retira de um serviço previamente marcado no estabelecimento.</li></ul>
 | <b><i>Impacto</i></b> | <ul><li>Fornece um feedback ao cliente em relação a confirmação do seu agendamento.</li></ul>
 
 | | Realocar Agendamentos | 
 |  :---: | :---: |
-| <b><i>Noção</i></b> | <ul><li>Ação realizada pelo cliente, quando este deseja remarcar um horário que estava previamente agendado.</li></ul>
-| <b><i>Impacto</i></b> | <ul><li>Ao realocar agendamento, o cliente necessita aguardar uma nova notificação para ter seu horário confirmado.</li></ul>
+| <b><i>Noção</i></b> | <ul><li>Ação realizada pelo cliente quando este deseja remarcar um horário que estava previamente agendado.</li></ul>
+| <b><i>Impacto</i></b> | <ul><li>Ao realocar agendamento o cliente necessita aguardar uma nova notificação para ter seu horário confirmado.</li></ul>
 
 | | Confirmar Agendamento | 
 |  :---: | :---: |
