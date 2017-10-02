@@ -42,7 +42,7 @@
 
 ***
 * Padrões de Projeto GoF
-  - [Bridge]()
+  - [Bridge](https://github.com/naiieandrade/2017.2-Desenho/wiki/Pattern-Bridge)
   - [Observer]()
 ***
   - [x] [Sprint 1](https://github.com/naiieandrade/2017.2-Desenho/wiki/Sprint01)    
