@@ -41,7 +41,7 @@
 * [Cenários e Léxicos](https://github.com/naiieandrade/2017.2-Desenho/wiki/Cen%C3%A1rios-e-L%C3%A9xicos)
 
 ***
-* [Padrões de Projeto GoF]()
+* Padrões de Projeto GoF
   - [Bridge]()
   - [Observer]()
 ***
