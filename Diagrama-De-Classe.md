@@ -1,6 +1,6 @@
 # 1. Diagrama de Classes
 
-<p align="justify"> O diagrama de classe que está sendo utilizado no projeto é o 2.0 e a versão seguinte é a versão 1.0, seguida da versão 2.0 que é a versão atual do diagrma.</p>
+<p align="justify"> O diagrama de classe que está sendo utilizado no projeto é o 2.0 e a versão seguinte é a versão 1.0, seguida da versão 2.0 que é a versão atual do diagrama.</p>
 
 ## 1.1 Versão Anterior do Diagrama de Classe (1.0)
 
