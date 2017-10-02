@@ -49,8 +49,8 @@ Os cenários e léxicos tratam-se de uma linguagem de denotação para explicar 
 
 | | Realocar Agendamentos | 
 |  :---: | :---: |
-| <b><i>Noção</i></b> | <ul><li>Ação realizada pelo cliente, quando este deseja remarcar um horário que estava previamente agendado.</li></ul>
-| <b><i>Impacto</i></b> | <ul><li>Ao realocar agendamento, o cliente necessita aguardar uma nova notificação para ter seu horário confirmado.</li></ul>
+| <b><i>Noção</i></b> | <ul><li>Ação realizada pelo cliente quando este deseja remarcar um horário que estava previamente agendado.</li></ul>
+| <b><i>Impacto</i></b> | <ul><li>Ao realocar agendamento o cliente necessita aguardar uma nova notificação para ter seu horário confirmado.</li></ul>
 
 | | Confirmar Agendamento | 
 |  :---: | :---: |
