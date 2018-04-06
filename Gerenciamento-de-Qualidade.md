@@ -1,4 +1,4 @@
-## Ciclo PDCA
+## 1. Ciclo PDCA
 
 <p align = "justify"> O conceito da melhora contínua, ou ciclo <b>PDCA</b> (planejar-fazer-verificar-agir), será utilizado durante todo o projeto e tem por objetivo a melhoria contínua das etapas de um processo. O intuito é ajudar a entender não só como um problema surge, mas também como deve ser solucionado, focando na causa e não nas consequências. Uma vez identificada a oportunidade de melhoria, é hora de agir para promover a mudança necessária e, então, atingir os resultados desejados com mais qualidade e eficiência.
 
@@ -11,7 +11,7 @@ O ciclo PDCA é assim chamado devido ao nome em inglês de cada uma das etapas q
 * **C**: do verbo “Check”, checar, analisar ou verificar.
 * **A**: do verbo “Act”, agir de forma a corrigir eventuais erros ou falhas
 
-### Qualidade dos artefatos
+### 1.1. Qualidade dos artefatos
 
 <p align = "justify"> Para o processo de qualidade dos artefatos é sequenciada as atividades a seguir, sabendo que o ciclo PDCA se encontra presente em uma ou mais atividades. </p>
 
@@ -23,7 +23,7 @@ O ciclo PDCA é assim chamado devido ao nome em inglês de cada uma das etapas q
 <p align = "justify"> <b>Propor melhorias</b>: Atividade que pode acontecer simultaneamente com <i>corrigir artefatos</i>, consiste em propor melhorias caso a qualidade ainda não tenha sido alcançada. Após a proposta, nesse fluxo alternativo, o processo retorna as atividades do início: confeccionar artefatos até que se tenha o artefato concluído.
 
 
-## ISO 9126
+## 2. ISO 9126
 
 <p align = "justify"> A norma NBR ISO/IEC 9126 representa a atual padronização mundial para a qualidade de produtos de software baseadas no níveis de características e subcaracterísticas. As características de qualidade do produto de software definidas na ISO 9126 podem ser usadas para especificar requisitos funcionais e não-funcionais do cliente e do usuário. Este descreve um modelo de qualidade do produto de software, composto de duas partes: <i>qualidade interna e qualidade externa</i> e <i>qualidade em uso</i>. A primeira parte do modelo especifica características para qualidade interna e externa, as quais são por sua vez subdivididas em subcaracterísticas. Estas subcaracterísticas são manifestadas externamente, quando o software é utilizado como parte de um sistema computacional, e são resultantes de atributos internos do software. As características definidas são aplicáveis a todo tipo de software. As características e subcaracterísticas fornecem terminologia consistente para tratar de qualidade do produto de software. 
 
@@ -32,9 +32,18 @@ O ciclo PDCA é assim chamado devido ao nome em inglês de cada uma das etapas q
 <p align = "justify"> <b> Portabilidade</b> - Capacidade do produto de software de ser transferido de um ambiente para outro.
 
 
-# Monitoramento e Controle
+# 3. Monitoramento e Controle
 
 <p align = "justify"> Controlar a qualidade é o processo de monitoramento e registro dos resultados da execução das atividades de qualidade para avaliar o desempenho e recomendar as mudanças necessárias. Os principais benefícios deste processo incluem: </p>
 
 * <p align = "justify"> <b>1.</b> identificar as causas da baixa qualidade do processo ou do produto e recomendar e/ou tomar medidas para eliminá-las;</p>
 * <p align = "justify"> <b>2.</b> validar a conformidade das entregas e do trabalho do projeto com os requisitos necessários à aceitação final especificados pelas principais partes interessadas. </p>
+
+(<a href="">PMBOK</a>, pág. 248)
+
+# 4. Referências Bibliográficas
+
+* PMI. *Um guia do conhecimento em gerenciamento de projetos.* Guia PMBOK® 5a. ed. - EUA: Project Management Institute, 2013
+
+* BUILDER, Project. Ciclo PDCA: uma ferramenta imprescindível ao gerente de projetos!.
+ Disponível em <[http://www.projectbuilder.com.br/blog-home/entry/pratica/ciclo-pdca-uma-ferramenta-imprescindivel-ao-gerente-de-projetos](http://www.projectbuilder.com.br/blog-home/entry/pratica/ciclo-pdca-uma-ferramenta-imprescindivel-ao-gerente-de-projetos)>. Acesso em 28/08/2017.
